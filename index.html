@@ -156,7 +156,7 @@ details.past{margin-top:28px;border-top:1px solid var(--line,#3334);padding-top:
 <div class="wrap">
   <header>
     <h1>Fall 2026 Study Board</h1>
-    <p class="sub">Replanned Fri Nov 27, after MATH Test 2. This weekend finishes the catch-up: 2DI4 by Sat Nov 28, 2CI4 by Sun Nov 29, 2SH4 videos by Sun Dec 6 alongside the project (due Wed Dec 9). STATS videos are spread one or two a day until Dec 10. 2CI4 reviews run Mon Nov 30 to Thu Dec 10 with two practice exams on Fri Dec 11, then each later final gets its own block. Anything you skip turns red and stays at the top until you tick it.</p>
+    <p class="sub">Replanned Fri Nov 27 (Sat Nov 28 shifted forward). The catch-up finishes 2CI4 by Sun Nov 29 and 2DI4 by Mon Nov 30, 2SH4 videos by Sun Dec 6 alongside the project (due Wed Dec 9). STATS videos are spread one or two a day until Dec 10. 2CI4 reviews run Mon Nov 30 to Thu Dec 10 with two practice exams on Fri Dec 11, then each later final gets its own block. Anything you skip turns red and stays at the top until you tick it.</p>
     <div class="links">
       <a href="https://avenue.cllmcmaster.ca/d2l/home" target="_blank" rel="noopener">Avenue to Learn</a>
       <a href="https://claude.ai/artifact/4ouvwWyM1dZXHYdhSbyjY6" target="_blank" rel="noopener">Full catch-up plan</a>
@@ -316,30 +316,27 @@ const PHASES = [
    ["as-stats-a6","stats","Assignment 6 on Childsmath, due TONIGHT 11:29 PM. Do this first"],
    ["q12","2di4","Module 5 analysis and FSMs: videos, then Set 1–2 problems (before or after the 12:30 lecture)"],
    ["q15","2ci4","Module 5 (Ch. 6) capacitors and inductors: videos, then the problems, before the 5:30 lecture"]]},
-  {date:"2026-11-28", label:"Sat Nov 28", tasks:[
-   ["q17","2ci4","Module 6 (Ch. 7) transients: videos, then the problems"],
-   ["d6","2di4","Module 6 problems (state reduction, design). Then you're caught up in 2DI4"],
-   ["q2","2sh4","C++ procedural programming (L20 topic): one short YouTube video, then write the L20 sample programs yourself without looking"],
-   ["hw9","stats","Ch. 9.1–9.2 hypothesis tests, practice-first: one YouTube video on hypothesis testing, then the 9 suggested exercises (this replaces watching L26–L29)"]]},
+  {date:"2026-11-28", label:"Sat Nov 28", tasks:[]},
   {date:"2026-11-29", label:"Sun Nov 29", tasks:[
+   ["q17","2ci4","Module 6 (Ch. 7) transients: videos, then the problems. Do this before Module 7"],
    ["c7","2ci4","Module 7 so far, 7.1–7.6 AC steady state (complex numbers, phasors, impedance): videos + notes. Then you're caught up in 2CI4"],
-   ["q5","2sh4","C++ classes (L21–L24 topics: class design, special members and Rule of Six, operator overloads): short YouTube videos, then write a small class with all six special members and two operator overloads from scratch"],
-   ["pj-2sh4-1","2sh4","Course project, session 1: read the spec, plan the classes, get it compiling (due Wed Dec 9, 11:29 PM)"]]}
+   ["q2","2sh4","C++ procedural programming (L20 topic): one short YouTube video, then write the L20 sample programs yourself without looking"],
+   ["q5","2sh4","C++ classes (L21–L24 topics: class design, special members and Rule of Six, operator overloads): short YouTube videos, then write a small class with all six special members and two operator overloads from scratch"]]}
  ]},
  {id:"finals", title:"Finals", range:"Nov 30–Dec 21", note:"Replanned Fri Nov 27. Until classes end (Wed Dec 9) each day mixes the last catch-up videos, the 2SH4 project and the 2CI4 module reviews, because 2CI4 is your first final. 2DI4 module reviews start Sat Dec 5. STATS and MATH reviews wait until after the 2DI4 final, since those finals are last and MATH only needs about 33% for a 70.", days:[
   {date:"2026-11-30", label:"Mon Nov 30", tasks:[
+   ["d6","2di4","Module 6 problems (state reduction, design). Then you're caught up in 2DI4 (moved from Sat)"],
    ["s2di4","2di4","Module 5 Homework Set 3: registers and counters (18 problems, starred first)"],
-   ["rv-2ci4-m1","2ci4","Module 1 review (Ch. 1): redo the tutorial and the Recommended Problems you got wrong, checked with the solution manual, plus your midterm mistakes from it"],
-   ["pr-2sh4-b","2sh4","C++ L25–L30 topics, practice-first: take the topic list from the slides, one short YouTube video per topic, then write the sample programs yourself"]]},
+   ["pj-2sh4-1","2sh4","Course project, session 1: read the spec, plan the classes, get it compiling (due Wed Dec 9, 11:29 PM)"]]},
   {date:"2026-12-01", label:"Tue Dec 1", tasks:[
    ["as-2di4-lab5pre","2di4","Lab 5 pre-lab, due Wed 2:30 PM at the lab"],
    ["f2di4-4","2di4","Go back over Labs 1–4 before Wednesday's Lab 5 practical"]]},
   {date:"2026-12-02", label:"Wed Dec 2", tasks:[
-   ["pe-2sh4-m1","2sh4","Evening: a 2SH4 past midterm, timed, written by hand like the real test, then every mistake (C material, L1–L19)"]]},
+   ["rv-2ci4-m1","2ci4","Module 1 review (Ch. 1): redo the tutorial and the Recommended Problems you got wrong, checked with the solution manual, plus your midterm mistakes from it"]]},
   {date:"2026-12-03", label:"Thu Dec 3", tasks:[
    ["as-math-lab5","math","Matlab Lab 5 on Childsmath, due tonight 11:29 PM"],
    ["rv-2ci4-m2","2ci4","Module 2 review (Ch. 2): redo the tutorial and the Recommended Problems you got wrong, checked with the solution manual, plus your midterm mistakes from it"],
-   ["pr-2sh4-c","2sh4","C++ L31 to the end, practice-first: same method. Then 2SH4 is caught up"]]},
+   ["pr-2sh4-b","2sh4","C++ L25–L30 topics, practice-first: take the topic list from the slides, one short YouTube video per topic, then write the sample programs yourself"]]},
   {date:"2026-12-04", label:"Fri Dec 4", tasks:[
    ["as-2ci4-ad3","2ci4","AD3 Homework 3, due tonight 11:29 PM"],
    ["rv-2ci4-m3","2ci4","Module 3 review (Ch. 3): redo the tutorial and the Recommended Problems you got wrong, checked with the solution manual, plus your midterm mistakes from it"],
@@ -347,8 +344,9 @@ const PHASES = [
   {date:"2026-12-05", label:"Sat Dec 5", tasks:[
    ["pj-2sh4-2","2sh4","Course project, session 2: core features working"],
    ["rv-2ci4-m4","2ci4","Module 4 review (Ch. 5): redo the tutorial and the Recommended Problems you got wrong, checked with the solution manual, including max power transfer"],
-   ["rv-2di4-m1","2di4","Module 1 review: the tutorial and the recommended problems, starred (*) ones first, by hand"]]},
+   ["pr-2sh4-c","2sh4","C++ L31 to the end, practice-first: same method. Then 2SH4 is caught up"]]},
   {date:"2026-12-06", label:"Sun Dec 6", tasks:[
+   ["rv-2di4-m1","2di4","Module 1 review: the tutorial and the recommended problems, starred (*) ones first, by hand"],
    ["rv-2di4-m2","2di4","Module 2 review: the tutorial and the recommended problems, starred (*) ones first, by hand, plus your midterm mistakes from it"],
    ["rv-2ci4-m6","2ci4","Module 5–6 review (capacitors, inductors, transients): redo the problems you got wrong when you learned them last week, checked with the solution manual"],
    ["pe-2ci4-0","2ci4","2CI4 past midterm, timed, then go over every mistake. Checkpoint before the practice finals"]]},
@@ -367,13 +365,14 @@ const PHASES = [
    ["pe-2ci4-3","2ci4","2CI4 extra practice final (a different past final from Dec 11's), timed at 2.5 hours, then every mistake"],
    ["rv-2ci4-all","2ci4","2CI4 overall review: one page of every formula and method from Modules 1–8, then a mixed set of your worst problems"],
    ["as-math-a6","math","Assignment 6 on Childsmath, due tonight 11:29 PM (quick)"],
-   ["rv-2sh4-a","2sh4","C basics review: Practice Question Sets 1–2 again without the solutions"]]},
+   ["hw9","stats","Ch. 9.1–9.2 hypothesis tests, practice-first: one YouTube video on hypothesis testing, then the 9 suggested exercises (this replaces watching L26–L29)"]]},
   {date:"2026-12-11", label:"Fri Dec 11", tasks:[
    ["as-stats-a7","stats","Assignment 7 on Childsmath, due tonight 11:29 PM (quick, before the practice exams)"],
    ["pe-2ci4-1","2ci4","2CI4 practice exam #1: a past final, timed at 2.5 hours, then go over every mistake"],
    ["pe-2ci4-2","2ci4","2CI4 practice exam #2 (or the midterm again), timed, then a last pass over the formula page. Sleep early"]]},
   {date:"2026-12-12", label:"Sat Dec 12", tasks:[
    ["x2ci4","2ci4","2CI4 FINAL, 12:30 PM"],
+   ["rv-2sh4-a","2sh4","C basics review: Practice Question Sets 1–2 again without the solutions"],
    ["rv-2sh4-b","2sh4","Evening, after the exam: functions, arrays and strings review (Practice Question Sets 3–5 again)"],
    ["rv-2sh4-c","2sh4","Evening: debugging and pointers review (Practice Question Sets 6–7 again)"]]},
   {date:"2026-12-13", label:"Sun Dec 13", tasks:[
@@ -493,7 +492,7 @@ const CLASS_TASKS={}, LATE={}, EARLY={}, CAUGHT_UP={}, PINNED={};
   /* Full catch-up by Sun Nov 29 (planned Nov 18): every missed video and tutorial has a fixed day.
      2DI4 and 2CI4 in-person classes before their catch-up day are covered by the module blocks. */
   const P={};const pin=(ids,d)=>ids.forEach(i=>P[i]=d);
-  pin(["a-2026-11-26-2sh4-tutorialt02","a-2026-11-12-2sh4-tutorialt02","a-2026-11-19-2sh4-tutorialt02"],"2026-11-28");pin(["a-2026-11-12-math-tutorialt01","a-2026-11-19-math-tutorialt01","a-2026-11-26-math-tutorialt01"],"drop");
+  pin(["a-2026-11-26-2sh4-tutorialt02","a-2026-11-12-2sh4-tutorialt02","a-2026-11-19-2sh4-tutorialt02"],"drop");pin(["a-2026-11-12-math-tutorialt01","a-2026-11-19-math-tutorialt01","a-2026-11-26-math-tutorialt01"],"drop");
   const COVERED={"2di4":"2026-11-27","2ci4":"2026-11-27"};
   Object.keys(CLASS_TASKS).forEach(d=>{
     CLASS_TASKS[d]=CLASS_TASKS[d].filter(t=>{
