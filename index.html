@@ -493,7 +493,8 @@ const CLASS_TASKS={}, LATE={}, EARLY={}, CAUGHT_UP={}, PINNED={};
      2DI4 and 2CI4 in-person classes before their catch-up day are covered by the module blocks. */
   const P={};const pin=(ids,d)=>ids.forEach(i=>P[i]=d);
   pin(["a-2026-11-26-2sh4-tutorialt02","a-2026-11-12-2sh4-tutorialt02","a-2026-11-19-2sh4-tutorialt02"],"drop");pin(["a-2026-11-12-math-tutorialt01","a-2026-11-19-math-tutorialt01","a-2026-11-26-math-tutorialt01"],"drop");
-  const COVERED={"2di4":"2026-11-27","2ci4":"2026-11-27"};
+  /* No lectures or tutorials in a course until its catch-up is done (Yusuf, Nov 28). Labs still happen. */
+  const COVERED={"2di4":"2026-12-01","2ci4":"2026-12-02","2sh4":"2026-12-06","math":"2026-12-21"};
   Object.keys(CLASS_TASKS).forEach(d=>{
     CLASS_TASKS[d]=CLASS_TASKS[d].filter(t=>{
       if(P[t.id]==="drop") return false;
