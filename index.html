@@ -571,14 +571,15 @@ function studyTasks(day){return day.tasks.map(([id,c,text])=>({id,c,text,kind:"s
 function dayTasks(date,day){
   const cls=CLASS_TASKS[date]||[], first=cls.filter(t=>!(CAUGHT_UP[t.c]===date)), after=cls.filter(t=>CAUGHT_UP[t.c]===date);
   const all=(EARLY[date]||[]).slice().sort((a,b)=>a.id<b.id?-1:1).concat(first, day?studyTasks(day):[], PINNED[date]||[], LATE[date]||[], after);
-  /* Priority (Yusuf, Nov 28): deadlines and exams first, then catch-up, then practice and exam prep, then lectures and tutorials last */
+  /* Priority (Yusuf, Nov 28): deadlines and exams first, then catch-up, then practice and exam prep, then lectures and tutorials last. Within each level, the course with the nearest final goes first. */
   const pr=t=>{const id=t.id;
     if(/^(as-|x)/.test(id)||(t.kind==="attend"&&/^Lab/.test(t.label)))return 0;
     if(/^pj-2sh4-4/.test(id))return 0;if(/^pj-/.test(id))return 2.5;
     if(t.kind==="study"&&!/^(rv-|pe-|pr-|hw9)/.test(id))return 2;
     if(t.kind==="study"||t.kind==="catchup")return 3;
     return 4};
-  return all.map((t,i)=>({t,i})).sort((a,b)=>pr(a.t)-pr(b.t)||a.i-b.i).map(({t})=>pr(t)===4&&t.kind==="attend"?{...t,text:t.text+" (lower priority: skip it if you're behind on the blocks above)"}:t);
+  const EX={"2ci4":1,"2sh4":2,"2di4":3,stats:4,math:5,all:6};
+  return all.map((t,i)=>({t,i})).sort((a,b)=>pr(a.t)-pr(b.t)||(EX[a.t.c]||9)-(EX[b.t.c]||9)||a.i-b.i).map(({t})=>pr(t)===4&&t.kind==="attend"?{...t,text:t.text+" (lower priority: skip it if you're behind on the blocks above)"}:t);
 }
 function allDays(){
   const out=[];PHASES.forEach(p=>p.days.forEach(d=>out.push({date:d.date,label:d.label,tasks:dayTasks(d.date,d)})));
