@@ -324,8 +324,8 @@ const PHASES = [
  ]},
  {id:"finals", title:"Finals", range:"Nov 30–Dec 21", note:"Replanned Fri Nov 27. Until classes end (Wed Dec 9) each day mixes the last catch-up videos, the 2SH4 project and the 2CI4 module reviews, because 2CI4 is your first final. 2DI4 module reviews start Sat Dec 5. STATS and MATH reviews wait until after the 2DI4 final, since those finals are last and MATH only needs about 33% for a 70.", days:[
   {date:"2026-11-30", label:"Mon Nov 30", tasks:[
-   ["d6","2di4","Module 6 problems (state reduction, design). Then you're caught up in 2DI4 (moved from Sat)"],
    ["s2di4","2di4","Module 5 Homework Set 3: registers and counters (18 problems, starred first)"],
+   ["d6","2di4","Module 6 problems (state reduction, design). Then you're caught up in 2DI4 (moved from Sat)"],
    ["pj-2sh4-1","2sh4","Course project, session 1: read the spec, plan the classes, get it compiling (due Wed Dec 9, 11:29 PM)"]]},
   {date:"2026-12-01", label:"Tue Dec 1", tasks:[
    ["as-2di4-lab5pre","2di4","Lab 5 pre-lab, due Wed 2:30 PM at the lab"],
@@ -569,7 +569,15 @@ function estH(t){
 function studyTasks(day){return day.tasks.map(([id,c,text])=>({id,c,text,kind:"study",date:day.date}))}
 function dayTasks(date,day){
   const cls=CLASS_TASKS[date]||[], first=cls.filter(t=>!(CAUGHT_UP[t.c]===date)), after=cls.filter(t=>CAUGHT_UP[t.c]===date);
-  return (EARLY[date]||[]).slice().sort((a,b)=>a.id<b.id?-1:1).concat(first, day?studyTasks(day):[], PINNED[date]||[], LATE[date]||[], after);
+  const all=(EARLY[date]||[]).slice().sort((a,b)=>a.id<b.id?-1:1).concat(first, day?studyTasks(day):[], PINNED[date]||[], LATE[date]||[], after);
+  /* Priority (Yusuf, Nov 28): deadlines and exams first, then catch-up, then practice and exam prep, then lectures and tutorials last */
+  const pr=t=>{const id=t.id;
+    if(/^(as-|x)/.test(id)||(t.kind==="attend"&&/^Lab/.test(t.label)))return 0;
+    if(/^pj-2sh4-4/.test(id))return 0;if(/^pj-/.test(id))return 2.5;
+    if(t.kind==="study"&&!/^(rv-|pe-|pr-|hw9)/.test(id))return 2;
+    if(t.kind==="study"||t.kind==="catchup")return 3;
+    return 4};
+  return all.map((t,i)=>({t,i})).sort((a,b)=>pr(a.t)-pr(b.t)||a.i-b.i).map(({t})=>pr(t)===4&&t.kind==="attend"?{...t,text:t.text+" (lower priority: skip it if you're behind on the blocks above)"}:t);
 }
 function allDays(){
   const out=[];PHASES.forEach(p=>p.days.forEach(d=>out.push({date:d.date,label:d.label,tasks:dayTasks(d.date,d)})));
