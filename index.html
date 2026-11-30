@@ -16,7 +16,7 @@
 :root{
   --bg:#f6f7fb; --surface:#ffffff; --fg:#1b1e2b; --muted:#5d6378; --line:#dfe2ec;
   --accent:#3346d3; --accent-soft:#e7eafc; --done:#2f8a57; --warn:#b5520b; --bad:#c4302b; --bad-soft:#fdecea;
-  --c-stats:#b5520b; --c-math:#2e6fb7; --c-2sh4:#7a3fb8; --c-2di4:#0f8a7e; --c-2ci4:#b8336a; --c-all:#5d6378;
+  --c-stats:#b5520b; --c-math:#2e6fb7; --c-2sh4:#7a3fb8; --c-2di4:#0f8a7e; --c-2ci4:#b8336a; --c-music:#8a6d00; --c-all:#5d6378;
   --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   --mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
@@ -24,12 +24,12 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#12141c; --surface:#1b1e29; --fg:#e8eaf2; --muted:#9aa0b5; --line:#2c3040;
   --accent:#8c9bff; --accent-soft:#252a48; --done:#5cc48a; --warn:#f0914a; --bad:#ff7b72; --bad-soft:#3a1f22;
-  --c-stats:#f0914a; --c-math:#6aa8ef; --c-2sh4:#b98af0; --c-2di4:#4cc7b9; --c-2ci4:#ef7aa7; --c-all:#9aa0b5;
+  --c-stats:#f0914a; --c-math:#6aa8ef; --c-2sh4:#b98af0; --c-2di4:#4cc7b9; --c-2ci4:#ef7aa7; --c-music:#e0c048; --c-all:#9aa0b5;
   color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#12141c; --surface:#1b1e29; --fg:#e8eaf2; --muted:#9aa0b5; --line:#2c3040;
   --accent:#8c9bff; --accent-soft:#252a48; --done:#5cc48a; --warn:#f0914a; --bad:#ff7b72; --bad-soft:#3a1f22;
-  --c-stats:#f0914a; --c-math:#6aa8ef; --c-2sh4:#b98af0; --c-2di4:#4cc7b9; --c-2ci4:#ef7aa7; --c-all:#9aa0b5;
+  --c-stats:#f0914a; --c-math:#6aa8ef; --c-2sh4:#b98af0; --c-2di4:#4cc7b9; --c-2ci4:#ef7aa7; --c-music:#e0c048; --c-all:#9aa0b5;
   color-scheme:dark}
 body{background:var(--bg);color:var(--fg);font:16px/1.5 var(--body)}
 .wrap{max-width:780px;margin:0 auto;padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:24px}
@@ -127,7 +127,7 @@ details.wkplan[open] summary{margin-bottom:10px}
 li.t.done .what{text-decoration:line-through;color:var(--muted)}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.8rem}
 .chip{font:500 .7rem var(--mono);letter-spacing:.04em;padding:2px 6px;border-radius:4px;border:1px solid currentColor;white-space:nowrap}
-.k-stats{color:var(--c-stats)} .k-math{color:var(--c-math)} .k-2sh4{color:var(--c-2sh4)} .k-2di4{color:var(--c-2di4)} .k-2ci4{color:var(--c-2ci4)} .k-all{color:var(--c-all)}
+.k-stats{color:var(--c-stats)} .k-math{color:var(--c-math)} .k-2sh4{color:var(--c-2sh4)} .k-2di4{color:var(--c-2di4)} .k-2ci4{color:var(--c-2ci4)} .k-music{color:var(--c-music)} .k-all{color:var(--c-all)}
 
 .tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
 table.wk{width:100%;border-collapse:collapse;font-size:.88rem}
@@ -231,8 +231,8 @@ details.past{margin-top:28px;border-top:1px solid var(--line,#3334);padding-top:
 
 <script>
 const AV = "https://avenue.cllmcmaster.ca/d2l/home";
-const LINKS = {stats:AV, math:AV, "2sh4":AV, "2di4":"https://avenue.cllmcmaster.ca/d2l/le/content/807941/Home", "2ci4":"https://avenue.cllmcmaster.ca/d2l/le/content/806882/Home", all:AV};
-const NAMES = {stats:"STATS 3Y03", math:"MATH 2Z03", "2sh4":"COMPENG 2SH4", "2di4":"COMPENG 2DI4", "2ci4":"ELECENG 2CI4", all:"All courses"};
+const LINKS = {stats:AV, math:AV, "2sh4":AV, "2di4":"https://avenue.cllmcmaster.ca/d2l/le/content/807941/Home", "2ci4":"https://avenue.cllmcmaster.ca/d2l/le/content/806882/Home", music:AV, all:AV};
+const NAMES = {stats:"STATS 3Y03", math:"MATH 2Z03", "2sh4":"COMPENG 2SH4", "2di4":"COMPENG 2DI4", "2ci4":"ELECENG 2CI4", music:"MUSIC 2MT3", all:"All courses"};
 
 /* day: 1=Mon … 5=Fri. mode: attend | watch. dates: only on these dates (labs). skip: weekly table only, not the daily checklist. */
 const CLASSES = [
@@ -372,6 +372,7 @@ const PHASES = [
    ["pe-2ci4-2","2ci4","2CI4 practice exam #2 (or the midterm again), timed, then a last pass over the formula page. Sleep early"]]},
   {date:"2026-12-12", label:"Sat Dec 12", tasks:[
    ["x2ci4","2ci4","2CI4 FINAL, 12:30 PM"],
+   ["x2mt3","music","MUSIC 2MT3 FINAL, 4:00–5:00 PM, online quiz on Avenue (Quizzes → Final Exam). 60 questions in 60 minutes, one attempt. Grab food after 2CI4 and be logged in by 3:55"],
    ["rv-2sh4-a","2sh4","C basics review: Practice Question Sets 1–2 again without the solutions"],
    ["rv-2sh4-b","2sh4","Evening, after the exam: functions, arrays and strings review (Practice Question Sets 3–5 again)"],
    ["rv-2sh4-c","2sh4","Evening: debugging and pointers review (Practice Question Sets 6–7 again)"]]},
@@ -432,6 +433,11 @@ const EXAMS = [
   covers:"Whole course so far: Modules 1–6 (Irwin Ch. 1–3, 5–7), plus Modules 7–8 (AC steady-state, power) once posted. Confirm on Avenue.",
   bring:"Past finals with solutions are under Past midterms and finals on Avenue.",
   start:"Tue Dec 1", phase:"finals"},
+ {id:"2mt3-final",c:"music",kind:"Final",name:"MUSIC 2MT3 Final",iso:"2026-12-12",when:"Sat Dec 12, 4:00–5:00 PM (everyone writes at the same time)",where:"Online: Avenue → Assessments → Quizzes → Final Exam. Write it from home",length:"60 minutes, 60 questions, 1 attempt. Auto-submits when time runs out",weight:"34%. You need about 83% for a 12 (90+). If you miss it you have to defer",
+  covers:"Everything in Topics 1–11: readings, webinars and video examples",
+  bring:"Same day as the 2CI4 final (ends 3:00 PM), so get home and logged in early. TA review office hours on Zoom (any TA): Mon Nov 30 8 AM and 6 PM, Wed Dec 2 6 PM, Thu Dec 3 9 AM and 4 PM, Mon Dec 7 9:30 AM, Wed Dec 9 9:30 AM. Links are in the 'Exam Review Sessions' announcement.",
+  start:"Light review only, after your other courses",
+  review:[["rv-mt3-oh","Optional: go to one TA review office hour on Zoom (times above)"],["rv-mt3-1","Skim the Topics 1–6 notes and readings (midterm material)"],["rv-mt3-2","Skim the Topics 7–11 notes, readings and webinars (new since the midterm)"],["rv-mt3-3","Redo your quiz questions on Avenue to see the question style"]]},
  {id:"2sh4-final",c:"2sh4",kind:"Final",name:"COMPENG 2SH4 Final",iso:"2026-12-14",when:"Mon Dec 14, 7:30 PM",where:"Room posted end of November",length:"2 hours",weight:"35%. Need at least 30% on the final to pass the course",
   covers:"Whole course: C basics, pointers, dynamic memory, OOD in C, C++ classes, special members, operator overloads. Confirm on Avenue.",
   bring:"Past finals and review videos are under Exam Preparation on Avenue.",
@@ -947,6 +953,4 @@ done=lsGet(); if(!done["seed-ess-1"]){["4.5.7","4.5.13","4.6.1"].forEach(q=>done
 })();
 </script>
 
-
-</body>
-</html>
+</body></html>
