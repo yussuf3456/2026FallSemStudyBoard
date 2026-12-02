@@ -323,7 +323,7 @@ const PHASES = [
    ["q2","2sh4","C++ procedural programming (L20 topic): one short YouTube video, then write the L20 sample programs yourself without looking"],
    ["q5","2sh4","C++ classes (L21–L24 topics: class design, special members and Rule of Six, operator overloads): short YouTube videos, then write a small class with all six special members and two operator overloads from scratch"]]}
  ]},
- {id:"finals", title:"Finals", range:"Nov 30–Dec 21", note:"Replanned Wed Dec 2 into blocks of whole days, one course at a time: 2DI4 Dec 2–4, STATS Dec 5, 2SH4 Dec 6, then 5 uninterrupted 2CI4 days (Dec 7–11). After each final the next course gets its days: 2SH4 Dec 13–14, 2DI4 Dec 15–16 (5 days total), STATS Dec 17–19 (about 3.5), MATH Dec 19–21 (the fewest). Only hard deadlines interrupt a block.", days:[
+ {id:"finals", title:"Finals", range:"Nov 30–Dec 21", note:"Replanned Wed Dec 2 by what each final needs (pass / C+): 2DI4 40 / 53 and 2CI4 30 / 50 get most of the time, every day, starting now. Then STATS (13 / 51), 2SH4 (30 / 31, your strongest course) and MATH (0 / 25). The last two days before each exam lean on that course.", days:[
   {date:"2026-11-30", label:"Mon Nov 30", tasks:[
    ["s2di4","2di4","Module 5 Homework Set 3: registers and counters (18 problems, starred first)"],
    ["d6","2di4","Module 6 problems (state reduction, design). Then you're caught up in 2DI4 (moved from Sat)"],
@@ -333,77 +333,78 @@ const PHASES = [
    ["f2di4-4","2di4","Go back over Labs 1–4 before Wednesday's Lab 5 practical"],
    ["c7","2ci4","Module 7 so far, 7.1–7.6 AC steady state (complex numbers, phasors, impedance): videos + notes. Then you're caught up in 2CI4"]]},
   {date:"2026-12-02", label:"Wed Dec 2", tasks:[
-   ["rv-2di4-m1","2di4","2DI4 day 1 of 5. Module 1 (number systems, Boolean algebra): the starred (*) recommended problems by hand"],
-   ["rv-2di4-m2","2di4","2DI4 Module 2 (canonical forms, K-maps): the starred (*) recommended problems by hand, plus your midterm mistakes from it"]]},
+   ["bk-2ci4-m6","2ci4","2CI4 practice book: finish Module 6 (6.8, then redo 6.9 yourself)"],
+   ["bk-2ci4-m7a","2ci4","2CI4 practice book: Module 7 problems 7.1–7.7 (sinusoids, phasors, impedance)"],
+   ["rv-2di4-m1","2di4","2DI4 practice book Module 1, then the starred (*) Module 1 textbook problems"]]},
   {date:"2026-12-03", label:"Thu Dec 3", tasks:[
    ["as-math-lab5","math","Matlab Lab 5 on Childsmath, due tonight 11:29 PM"],
-   ["rv-2di4-m3","2di4","2DI4 day 2 of 5. Module 3 (combinational: adders, decoders, muxes, encoders, comparators): starred problems by hand"],
-   ["rv-2di4-m4","2di4","2DI4 Module 4 (programmable logic, Verilog): starred problems, write the Verilog by hand"],
-   ["pe-2di4-0","2di4","2DI4 past Test 1 (2013, from the past-exams folder), timed, then check against the solution"]]},
+   ["bk-2ci4-m7b","2ci4","2CI4 practice book: Module 7 problems 7.8–7.14 (phasor diagrams, nodal, mesh, Thevenin)"],
+   ["rv-2di4-m2","2di4","2DI4 practice book Module 2 (K-maps), then the starred Module 2 textbook problems"],
+   ["hw9","stats","STATS Ch. 9.1–9.2 hypothesis tests: one YouTube video, then the 9 suggested exercises"]]},
   {date:"2026-12-04", label:"Fri Dec 4", tasks:[
    ["as-2ci4-ad3","2ci4","AD3 Homework 3, due tonight 11:29 PM"],
-   ["rv-2di4-m5","2di4","2DI4 day 3 of 5. Module 5 (latches, flip-flops, state tables, registers, counters): starred problems by hand"],
-   ["rv-2di4-m6","2di4","2DI4 Module 6 and later (state reduction, FSM design): starred problems by hand"]]},
+   ["bk-2ci4-m8","2ci4","2CI4 practice book: Module 8 problems 8.1–8.7 (AC power)"],
+   ["rv-2di4-m3","2di4","2DI4 practice book Module 3 (combinational), then the starred Module 3 textbook problems"]]},
   {date:"2026-12-05", label:"Sat Dec 5", tasks:[
-   ["hw9","stats","STATS day 1. Ch. 9.1–9.2 hypothesis tests, practice-first: one YouTube video, then the 9 suggested exercises"],
-   ["pr-stats-9b","stats","Rest of Ch. 9 that lectures covered: one YouTube video per section while you do the suggested exercises"],
-   ["pe-stats-0","stats","Both STATS sample midterms again, timed, then every mistake (covers Ch. 2–8)"]]},
+   ["bk-2ci4-m12","2ci4","2CI4 practice book: Modules 1–2, quick pass"],
+   ["rv-2di4-m4","2di4","2DI4 practice book Module 4 (Verilog, ROM/PLA), then the starred Module 4 textbook problems"],
+   ["pr-stats-9b","stats","STATS rest of Ch. 9: one YouTube video per section while you do the suggested exercises"]]},
   {date:"2026-12-06", label:"Sun Dec 6", tasks:[
-   ["pj-2sh4-2","2sh4","2SH4 day 1. Course project, big session: get every feature working today, since the next 5 days are 2CI4 (due Wed Dec 9)"],
-   ["pj-2sh4-3","2sh4","Course project: test edge cases and fix memory leaks so only a final check is left"],
-   ["rv-2sh4-a","2sh4","C review: Practice Question Sets 1–5 again without the solutions"]]},
+   ["bk-2ci4-m34","2ci4","2CI4 practice book: Modules 3–4 (nodal, mesh, superposition, Thevenin, max power)"],
+   ["rv-2di4-m5","2di4","2DI4 practice book Module 5 (flip-flops, analysis, counters), then the starred Module 5 textbook problems"],
+   ["pj-2sh4-2","2sh4","2SH4 project, big session: get the core features working (due Wed Dec 9)"]]},
   {date:"2026-12-07", label:"Mon Dec 7", tasks:[
-   ["bk-2ci4-m6","2ci4","2CI4 day 1 of 5. Practice book: finish Module 6 (6.8, then redo 6.9 yourself)"],
-   ["bk-2ci4-m7a","2ci4","Practice book: Module 7 problems 7.1–7.7 (sinusoids, phasors, impedance)"],
-   ["bk-2ci4-m7b","2ci4","Practice book: Module 7 problems 7.8–7.14 (phasor diagrams, nodal, mesh, Thevenin, superposition)"]]},
+   ["bk-2ci4-buf","2ci4","2CI4: anything left in the book, then redo Module 5 (C, L, energy) without looking. Book done"],
+   ["rv-2di4-m6","2di4","2DI4 practice book Module 6 (state reduction, FSM design), then the starred Module 6 textbook problems"],
+   ["pj-2sh4-3","2sh4","2SH4 project: finish features, test edge cases, fix memory leaks"]]},
   {date:"2026-12-08", label:"Tue Dec 8", tasks:[
-   ["bk-2ci4-m8","2ci4","2CI4 day 2 of 5. Practice book: Module 8 problems 8.1–8.7 (AC power)"],
-   ["bk-2ci4-m12","2ci4","Practice book: Modules 1–2, quick pass"],
-   ["bk-2ci4-m34","2ci4","Practice book: Modules 3–4 (nodal, mesh, superposition, Thevenin, max power). The book is done after this"]]},
+   ["pe-2ci4-mock","2ci4","2CI4 mock final (end of the practice book), timed at 2.5 hours, formula sheet only. Then every mistake"],
+   ["pe-2di4-0","2di4","2DI4 past Test 1 2013 (past-exams folder), timed, by hand, then check the solutions"],
+   ["pe-stats-0","stats","STATS both sample midterms again, timed, then every mistake"]]},
   {date:"2026-12-09", label:"Wed Dec 9", tasks:[
-   ["pj-2sh4-4","2sh4","2SH4 project: final check and SUBMIT by 11:29 PM (short, it should already work)"],
-   ["pe-2ci4-mock","2ci4","2CI4 day 3 of 5. Mock final at the end of the practice book, timed at 2.5 hours, formula sheet only. Then every mistake"],
-   ["bk-2ci4-buf","2ci4","Redo Module 5 (capacitors, inductors, energy) and anything you got wrong on the mock"]]},
+   ["pj-2sh4-4","2sh4","2SH4 project: final check and SUBMIT by 11:29 PM"],
+   ["pe-2ci4-1","2ci4","2CI4 past final from Avenue, timed at 2.5 hours, then every mistake"]]},
   {date:"2026-12-10", label:"Thu Dec 10", tasks:[
    ["as-math-a6","math","Assignment 6 on Childsmath, due tonight 11:29 PM (quick)"],
-   ["pe-2ci4-1","2ci4","2CI4 day 4 of 5. A past final from Avenue, timed at 2.5 hours, then every mistake"],
+   ["pe-2ci4-2","2ci4","2CI4 a different past final, timed, then every mistake"],
    ["pe-2ci4-0","2ci4","2CI4 past midterm, timed, then every mistake"]]},
   {date:"2026-12-11", label:"Fri Dec 11", tasks:[
    ["as-stats-a7","stats","Assignment 7 on Childsmath, due tonight 11:29 PM (quick)"],
-   ["pe-2ci4-2","2ci4","2CI4 day 5 of 5. A different past final, timed, then every mistake"],
-   ["rv-2ci4-all","2ci4","Mistake list (only what you still get wrong) and a one-page summary of what's NOT on the formula sheet (τ, ζ/ω₀ links, Z_L, Z_C, C/L combinations, AC max power). Sleep early"]]},
+   ["mk-2ci4-1","2ci4","2CI4 mistake list: redo only what you still get wrong"],
+   ["rv-2ci4-all","2ci4","2CI4 one-page summary of what's NOT on the formula sheet (τ, ζ/ω₀ links, Z_L, Z_C, C/L combinations, AC max power). Sleep early"]]},
   {date:"2026-12-12", label:"Sat Dec 12", tasks:[
    ["x2ci4","2ci4","2CI4 FINAL, 12:30 PM"],
    ["x2mt3","music","MUSIC 2MT3 FINAL, 4:00–5:00 PM, online quiz on Avenue (Quizzes → Final Exam). 60 questions in 60 minutes, one attempt. Grab food after 2CI4 and be logged in by 3:55"]]},
   {date:"2026-12-13", label:"Sun Dec 13", tasks:[
-   ["rv-2sh4-d","2sh4","2SH4 day 2. C pointers, dynamic memory and debugging: Practice Question Sets 6–8 again, by hand"],
-   ["rv-2sh4-e","2sh4","C++: classes, Rule of Six, operator overloads, and the L25 to end topics. Write one small class from scratch by hand"],
-   ["pe-2sh4-1","2sh4","2SH4 Exam 2005 (past-exams folder), timed at 2 hours, by hand, then check with the solution"]]},
+   ["rv-2sh4-d","2sh4","2SH4 C review: Practice Question Sets 1–8 again by hand, pointers and dynamic memory first"],
+   ["pe-2sh4-1","2sh4","2SH4 Exam 2005 (past-exams folder), timed at 2 hours, by hand, then check with the solution"],
+   ["rv-2di4-all","2di4","2DI4 redo every practice-book problem you got wrong"]]},
   {date:"2026-12-14", label:"Mon Dec 14", tasks:[
-   ["pe-2sh4-2","2sh4","2SH4 day 3. Morning: Exam 2006, timed, then check with the solution"],
-   ["rv-2sh4-all","2sh4","Afternoon: your mistakes from both exams, plus the review videos in Exam Preparation"],
+   ["pe-2sh4-2","2sh4","Morning: 2SH4 Exam 2006, timed, then check with the solution"],
+   ["rv-2sh4-e","2sh4","Afternoon: C++ classes, Rule of Six, operator overloads, L25 to end. Write one small class by hand"],
    ["x2sh4","2sh4","2SH4 FINAL, 7:30 PM"]]},
   {date:"2026-12-15", label:"Tue Dec 15", tasks:[
-   ["rv-2di4-all","2di4","2DI4 day 4 of 5. Redo every problem you got wrong on Dec 2–4, plus Labs 1–5"],
-   ["pe-2di4-1","2di4","2DI4 past Test 1s (2009 and 2010, past-exams folder), timed, by hand, then check with the solutions"]]},
+   ["pe-2di4-1","2di4","2DI4 past Test 1s (2009, 2010), timed, by hand, then check"],
+   ["pe-2di4-2","2di4","2DI4 past Test 2s (2009, 2010: sequential circuits), timed, by hand, then check"],
+   ["rv-stats-sf1","stats","STATS sample final by topic, first half. For each question, do its textbook twins"]]},
   {date:"2026-12-16", label:"Wed Dec 16", tasks:[
-   ["pe-2di4-2","2di4","2DI4 day 5 of 5. Past Test 2s (2009 and 2010: sequential circuits), timed, by hand, then check"],
-   ["pe-2di4-3","2di4","Your mistakes from all the past tests, one more time. Sleep early"]]},
+   ["pe-2di4-3","2di4","2DI4 one more past Test 2 (2008), timed, then every mistake from all the past tests"],
+   ["rv-2di4-fin","2di4","2DI4 one page of methods per module, plus Labs 1–5. Sleep early"],
+   ["rv-stats-sf2","stats","STATS sample final by topic, second half"]]},
   {date:"2026-12-17", label:"Thu Dec 17", tasks:[
    ["x2di4","2di4","2DI4 FINAL, 12:30 PM"],
-   ["rv-stats-sf1","stats","STATS day 2. Evening: sample final by topic, first half. For each question, do its textbook twins (your prof writes each final question as a twin of a sample one)"]]},
+   ["pe-stats-1","stats","Evening: STATS sample final, timed at 2.5 hours, then every mistake"]]},
   {date:"2026-12-18", label:"Fri Dec 18", tasks:[
-   ["rv-stats-sf2","stats","STATS day 3. Sample final by topic, second half, same method"],
-   ["pe-stats-1","stats","STATS sample final, timed at 2.5 hours, then every mistake"],
-   ["rv-stats-all","stats","STATS one-page sheet: every distribution, interval and test, and when to use each"]]},
+   ["pe-stats-2","stats","STATS redo every sample-final mistake and the MT2 red-marked pairs"],
+   ["rv-stats-all","stats","STATS one-page sheet: every distribution, interval and test, and when to use each"],
+   ["pe-math-0","math","MATH Exam 2Z03 Sample C (past-exams folder), timed, then check"]]},
   {date:"2026-12-19", label:"Sat Dec 19", tasks:[
-   ["pe-stats-2","stats","Morning: redo every sample-final mistake and the MT2 red-marked pairs"],
+   ["rv-stats-last","stats","Morning: STATS one-page sheet and your mistake list, light"],
    ["xstats","stats","STATS FINAL, 4:00 PM"],
-   ["pe-math-0","math","MATH day 1. Evening: Exam 2Z03 Sample C (past-exams folder), timed, then check"]]},
+   ["p8m","math","Evening: MATH 4.4 and later (new since Test 2): one YouTube video per section, then Practice 8 4.4.54, 4.4.57, 4.4.69"]]},
   {date:"2026-12-20", label:"Sun Dec 20", tasks:[
-   ["p8m","math","MATH day 2. 4.4 and later (new since Test 2): one YouTube video per section, then Practice 8 4.4.54, 4.4.57, 4.4.69"],
    ["pe-math-1","math","MATH practice final (M2C03 Practice Final, past-exams folder), timed at 2.5 hours, then every mistake"],
-   ["rv-math-all","math","One-page method sheet: which technique for which equation, plus the Laplace table"]]},
+   ["rv-math-all","math","MATH one-page method sheet: which technique for which equation, plus the Laplace table"]]},
   {date:"2026-12-21", label:"Mon Dec 21", tasks:[
    ["pe-math-2","math","Morning, light: the method sheet and yesterday's mistakes"],
    ["xmath","math","MATH FINAL, 12:30 PM"]]}
