@@ -499,6 +499,8 @@ const CLASS_TASKS={}, LATE={}, EARLY={}, CAUGHT_UP={}, PINNED={};
       if(P[t.id]){const orig=shortDate(d),pd=P[t.id];
         (PINNED[pd]=PINNED[pd]||[]).push({...t,date:pd,kind:"catchup",text:t.kind==="watch"?"Watch "+NAMES[t.c]+" Lecture "+t.label.slice(1)+" (posted "+orig+")":"Go over the "+NAMES[t.c]+" "+t.label.replace(/ \w+ \w+ \d+$/,"")+" from "+orig+" (slides and notes on Avenue)"});return false}
       if(COVERED[t.c]&&d<COVERED[t.c]&&t.kind==="attend"&&!/^Lab/.test(t.label)) return false;
+      /* Finals mode (Yusuf, Dec 2): no more lectures or tutorials on the board, labs only. */
+      if(d>="2026-12-02"&&t.kind==="attend"&&!/^Lab/.test(t.label)) return false;
       return true});
   });
   Object.keys(CLASS_TASKS).forEach(d=>{
