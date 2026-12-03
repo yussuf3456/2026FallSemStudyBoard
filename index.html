@@ -570,7 +570,9 @@ function estH(t){
 function studyTasks(day){return day.tasks.map(([id,c,text])=>({id,c,text,kind:"study",date:day.date}))}
 function dayTasks(date,day){
   const cls=CLASS_TASKS[date]||[], first=cls.filter(t=>!(CAUGHT_UP[t.c]===date)), after=cls.filter(t=>CAUGHT_UP[t.c]===date);
-  const all=(EARLY[date]||[]).slice().sort((a,b)=>a.id<b.id?-1:1).concat(first, day?studyTasks(day):[], PINNED[date]||[], LATE[date]||[], after);
+  const all=(EARLY[date]||[]).slice().sort((a,b)=>a.id<b.id?-1:1).concat(first, day?studyTasks(day):[], PINNED[date]||[], LATE[date]||[], after)
+    /* No lectures or tutorials anywhere on the board (Yusuf, Dec 3). Labs stay. */
+    .filter(t=>!(t.kind==="watch"||(t.kind==="attend"&&!/^Lab/.test(t.label))||(t.kind==="catchup"&&(/^w-/.test(t.id)||(/^a-/.test(t.id)&&!/^Lab/.test(t.label))))));
   /* Priority (Yusuf, Nov 28): deadlines and exams first, then catch-up, then practice and exam prep, then lectures and tutorials last. Within each level, the course with the nearest final goes first. */
   const pr=t=>{const id=t.id;
     if(/^(as-|x)/.test(id)||(t.kind==="attend"&&/^Lab/.test(t.label)))return 0;
