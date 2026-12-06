@@ -157,7 +157,7 @@ details.past{margin-top:28px;border-top:1px solid var(--line,#3334);padding-top:
 <div class="wrap">
   <header>
     <h1>Fall 2026 Study Board</h1>
-    <p class="sub">Crunch time (updated Sat Dec 5): 3–5 blocks a day, same priority order (2CI4, then the 2SH4 project, 2DI4, STATS, MATH). Dec 6–11 is still mostly 2CI4 (final Sat Dec 12), but every day now also has a 2SH4 review slot (C basics, arrays, pointers) so the Dec 14 final isn't cold. 2DI4 Modules 3–4 moved up to Dec 8–9, and STATS starts early on Dec 10. Each block is ordered by priority; if a day runs long, the last block is the one to drop. Anything you skip turns red and stays at the top until you tick it.</p>
+    <p class="sub">Crunch time (updated Sat Dec 5): 3–5 blocks a day, ordered by how much each course matters: 2CI4, then 2DI4 (weakest, needs 40% on the final), the 2SH4 project and final, STATS, MATH. Before every final: practice exams, then a mistake redo. 2CI4 gets a mock + 2 past finals + a past midterm; 2DI4 gets 2 past-test sets + a timed mock final; 2SH4 gets 2 past exams; STATS the sample final with its twins; MATH 2 practice finals. Dec 6–11 is still mostly 2CI4, with a short 2SH4 slot most days and 2DI4 kept warm. If a day runs long, drop the last block. Anything you skip turns red and stays at the top until you tick it.</p>
     <div class="links">
       <a href="https://avenue.cllmcmaster.ca/d2l/home" target="_blank" rel="noopener">Avenue to Learn</a>
       <a href="https://claude.ai/artifact/4ouvwWyM1dZXHYdhSbyjY6" target="_blank" rel="noopener">Full catch-up plan</a>
@@ -363,7 +363,7 @@ const PHASES = [
    ["pe-2ci4-2","2ci4","2CI4 a different past final, timed, then every mistake"],
    ["pe-2ci4-0","2ci4","2CI4 past midterm, timed, then every mistake"],
    ["rv-2sh4-x2","2sh4","2SH4 quick touch (~1 h): pointers and dynamic memory (Practice Sets 6–8). Trace what each pointer line prints, malloc/free pairs. Paper only"],
-   ["rv-stats-c2","stats","STATS early start (~1.5 h): Ch. 2 probability, the most important problems only"]]},
+   ["rv-2di4-m56r","2di4","2DI4 (~1.5 h, keeps 2DI4 warm during 2CI4 week): redo the starred Module 5–6 problems you got wrong the first time (counters, FSM design)"]]},
   {date:"2026-12-11", label:"Fri Dec 11", tasks:[
    ["as-stats-a7","stats","Assignment 7 on Childsmath, due tonight 11:29 PM (quick)"],
    ["mk-2ci4-1","2ci4","2CI4 mistake list: redo only what you still get wrong"],
@@ -383,19 +383,17 @@ const PHASES = [
    ["mk-2sh4-1","2sh4","Afternoon: 2SH4 redo every mistake from Exams 2005 and 2006, then the Practice Set questions you missed. Eat, rest, go"],
    ["x2sh4","2sh4","2SH4 FINAL, 7:30 PM"]]},
   {date:"2026-12-15", label:"Tue Dec 15", tasks:[
-   ["rv-2di4-m56r","2di4","2DI4 (~1.5 h): redo the starred Module 5–6 problems you got wrong the first time (counters, FSM design)"],
    ["pe-2di4-1","2di4","2DI4 past Test 1s (2009, 2010, 2013), timed, by hand, then check"],
    ["rv-2di4-m1","2di4","2DI4 Module 1 quick pass (number systems, codes), most important problems only"],
-   ["rv-stats-c3","stats","STATS (~1.5 h): Ch. 3 discrete distributions, most important problems"]]},
+   ["pe-2di4-2","2di4","2DI4 past Test 2s (2008, 2009, 2010: sequential circuits), timed, by hand, then check"]]},
   {date:"2026-12-16", label:"Wed Dec 16", tasks:[
-   ["pe-2di4-2","2di4","2DI4 past Test 2s (2008, 2009, 2010: sequential circuits), timed, by hand, then check"],
+   ["pe-2di4-3","2di4","2DI4 MOCK FINAL, timed 2.5 h, closed notes: two starred problems from every module of the practice book (1–6), mixed order, by hand. Then mark it and add every miss to the redo list"],
    ["rv-2di4-all","2di4","2DI4 redo every practice-book and past-test problem you got wrong"],
-   ["rv-stats-c4","stats","STATS (~1.5 h): Ch. 4 continuous distributions, most important problems"],
    ["rv-2di4-fin","2di4","2DI4 one page of methods per module, plus Labs 1–5. Sleep early"]]},
   {date:"2026-12-17", label:"Thu Dec 17", tasks:[
    ["x2di4","2di4","2DI4 FINAL, 12:30 PM"],
    ["rv-stats-sf1","stats","Evening: STATS sample final by topic, first half. For each question, do its textbook twins"],
-   ["rv-stats-c67","stats","STATS (~1.5 h): Ch. 6–7 descriptive stats and sampling, most important problems"]]},
+   ["rv-stats-c4","stats","STATS (~1.5 h): Ch. 2–8 quick pass, only the question types you lost marks on in Midterms 1 and 2"]]},
   {date:"2026-12-18", label:"Fri Dec 18", tasks:[
    ["pr-stats-9b","stats","STATS Ch. 9 (hypothesis tests): the 9 suggested 9.1–9.2 exercises, then the rest of Ch. 9, one YouTube video per section"],
    ["rv-stats-sf2","stats","STATS sample final by topic, second half"],
