@@ -157,7 +157,7 @@ details.past{margin-top:28px;border-top:1px solid var(--line,#3334);padding-top:
 <div class="wrap">
   <header>
     <h1>Fall 2026 Study Board</h1>
-    <p class="sub">Crunch time (updated Sat Dec 5): 3–5 blocks a day, ordered by how much each course matters: 2CI4, then 2DI4 (weakest, needs 40% on the final), the 2SH4 project and final, STATS, MATH. Before every final: practice exams, then a mistake redo. 2CI4 gets a mock + 2 past finals + a past midterm; 2DI4 gets 2 past-test sets + a timed mock final; 2SH4 gets 2 past exams; STATS the sample final with its twins; MATH 2 practice finals. Dec 6–11 is still mostly 2CI4, with a short 2SH4 slot most days and 2DI4 kept warm. If a day runs long, drop the last block. Anything you skip turns red and stays at the top until you tick it.</p>
+    <p class="sub">Crunch time (updated Sun Dec 6): 2SH4 project CODE FREEZE is Mon Dec 7 11:59 PM (peer review doc Wed Dec 9). 2SH4 reviews now follow Scott's C++-heavy final outline (90% C++) and the 2024+ past finals. 3–5 blocks a day, ordered by how much each course matters: 2CI4, then 2DI4 (weakest, needs 40% on the final), the 2SH4 project and final, STATS, MATH. Before every final: practice exams, then a mistake redo. 2CI4 gets a mock + 2 past finals + a past midterm; 2DI4 gets 2 past-test sets + a timed mock final; 2SH4 gets the 2024+ past finals; STATS the sample final with its twins; MATH 2 practice finals. Dec 6–11 is still mostly 2CI4, with a short 2SH4 slot most days and 2DI4 kept warm. If a day runs long, drop the last block. Anything you skip turns red and stays at the top until you tick it.</p>
     <div class="links">
       <a href="https://avenue.cllmcmaster.ca/d2l/home" target="_blank" rel="noopener">Avenue to Learn</a>
       <a href="https://claude.ai/artifact/4ouvwWyM1dZXHYdhSbyjY6" target="_blank" rel="noopener">Full catch-up plan</a>
@@ -327,7 +327,7 @@ const PHASES = [
   {date:"2026-11-30", label:"Mon Nov 30", tasks:[
    ["s2di4","2di4","Module 5 Homework Set 3: registers and counters (18 problems, starred first)"],
    ["d6","2di4","Module 6 problems (state reduction, design). Then you're caught up in 2DI4 (moved from Sat)"],
-   ["pj-2sh4-1","2sh4","Course project, session 1: read the spec, plan the classes, get it compiling (due Wed Dec 9, 11:29 PM)"]]},
+   ["pj-2sh4-1","2sh4","Course project, session 1: read the spec, plan the classes, get it compiling (code freeze Mon Dec 7, peer review doc Wed Dec 9)"]]},
   {date:"2026-12-01", label:"Tue Dec 1", tasks:[
    ["as-2di4-lab5pre","2di4","Lab 5 pre-lab, due Wed 2:30 PM at the lab"],
    ["f2di4-4","2di4","Go back over Labs 1–4 before Wednesday's Lab 5 practical"]]},
@@ -342,45 +342,45 @@ const PHASES = [
   {date:"2026-12-06", label:"Sun Dec 6", tasks:[
    ["bk-2ci4-m8","2ci4","2CI4 practice book: Module 8 problems 8.1–8.7 (AC power)"],
    ["as-2ci4-ad3","2ci4","AD3 Homework 3 (RLC), now due Mon Dec 7. Do it today so Monday is free"],
-   ["pj-2sh4-2","2sh4","2SH4 project, big session: get the core features working (due Wed Dec 9)"],
+   ["pj-2sh4-2","2sh4","2SH4 project, big session: get the core features working. CODE FREEZE is Mon Dec 7, 11:59 PM"],
    ["rv-2sh4-a","2sh4","2SH4 review (~1.5 h): C basics and storage duration, Practice Question Sets 1–2 by hand"]]},
   {date:"2026-12-07", label:"Mon Dec 7", tasks:[
    ["bk-2ci4-m34","2ci4","2CI4 practice book: Modules 3–4 (nodal, mesh, superposition, Thevenin, max power)"],
-   ["pj-2sh4-3","2sh4","2SH4 project: finish features, test edge cases, fix memory leaks. Also check AD3 HW3 is submitted (due today)"],
-   ["rv-2di4-m6","2di4","2DI4 practice book Module 6 (state reduction, FSM design), then the starred Module 6 textbook problems"],
-   ["rv-2sh4-b","2sh4","2SH4 review (~1.5 h): types, loops, arrays, strings, Practice Question Sets 3–5 by hand"]]},
+   ["pj-2sh4-3","2sh4","2SH4 project CODE FREEZE tonight 11:59 PM: finish features, test, fix leaks, push ALL code to GitHub and upload the .txt to the Avenue dropbox. Commits after this are ignored. Also check AD3 HW3 is submitted (due today)"],
+   ["rv-2di4-m6","2di4","2DI4 practice book Module 6 (state reduction, FSM design), then the starred Module 6 textbook problems"]]},
   {date:"2026-12-08", label:"Tue Dec 8", tasks:[
    ["bk-2ci4-buf","2ci4","2CI4: quick pass of Modules 1–2, then redo Module 5 (C, L, energy) without looking. Book done"],
    ["pe-2ci4-mock","2ci4","2CI4 mock final (end of the practice book), timed at 2.5 hours, formula sheet only. Then every mistake"],
-   ["rv-2sh4-x1","2sh4","2SH4 quick touch (~1 h): Practice Question Sets 1–4 (C basics, arrays, strings). Read each question and write the answer on paper, no long coding. Just keeps C fresh"],
+   ["rv-2sh4-x1","2sh4","2SH4 C++ review 2 (~1.5 h): classes, the 4 special member functions, Rule of Six, shallow vs deep copy (L21–L22). Write one class with a heap array and all 4 by hand"],
    ["rv-2di4-m4","2di4","2DI4 practice book Module 4 (Verilog, ROM/PLA), then the starred Module 4 textbook problems"]]},
   {date:"2026-12-09", label:"Wed Dec 9", tasks:[
-   ["pj-2sh4-4","2sh4","2SH4 project: final check and SUBMIT by 11:29 PM"],
+   ["pj-2sh4-4","2sh4","2SH4 project Peer Review Document (~1 h): push to GitHub AND upload to the Avenue dropbox by 11:59 PM. Code is already frozen, don't commit code"],
    ["pe-2ci4-1","2ci4","2CI4 past final from Avenue, timed at 2.5 hours, then every mistake"],
-   ["rv-2di4-m3","2di4","2DI4 practice book Module 3 (combinational), then the starred Module 3 textbook problems"]]},
+   ["rv-2di4-m3","2di4","2DI4 practice book Module 3 (combinational), then the starred Module 3 textbook problems"],
+   ["rv-2sh4-b","2sh4","2SH4 C++ review 1 (~1.5 h): functions and pass by value / reference / pointer, const placement, pointer arithmetic (L11–L13, L19–L20). Trace by hand"]]},
   {date:"2026-12-10", label:"Thu Dec 10", tasks:[
    ["as-math-a6","math","Assignment 6 on Childsmath, due tonight 11:29 PM (quick)"],
    ["pe-2ci4-2","2ci4","2CI4 a different past final, timed, then every mistake"],
    ["pe-2ci4-0","2ci4","2CI4 past midterm, timed, then every mistake"],
-   ["rv-2sh4-x2","2sh4","2SH4 quick touch (~1 h): pointers and dynamic memory (Practice Sets 6–8). Trace what each pointer line prints, malloc/free pairs. Paper only"],
+   ["rv-2sh4-x2","2sh4","2SH4 C++ review 3 (~1.5 h): function and operator overloads, ADTs Stack and Array List (L23–L25)"],
    ["rv-2di4-m56r","2di4","2DI4 (~1.5 h, keeps 2DI4 warm during 2CI4 week): redo the starred Module 5–6 problems you got wrong the first time (counters, FSM design)"]]},
   {date:"2026-12-11", label:"Fri Dec 11", tasks:[
    ["as-stats-a7","stats","Assignment 7 on Childsmath, due tonight 11:29 PM (quick)"],
    ["mk-2ci4-1","2ci4","2CI4 mistake list: redo only what you still get wrong"],
    ["rv-2ci4-all","2ci4","2CI4 one-page summary of what's NOT on the formula sheet (τ, ζ/ω₀ links, Z_L = jωL, Z_C = 1/(jωC), C/L combinations, AC max power). Sleep early"],
-   ["rv-2sh4-c","2sh4","2SH4 review (~1.5 h): debugging and pointers, Practice Question Set 6 by hand. Then sleep early"]]},
+   ["rv-2sh4-c","2sh4","2SH4 C++ review 4 (~1.5 h): inheritance, composition, polymorphism, virtual functions, abstract class/interface, UML (L27–L30). Then sleep early"]]},
   {date:"2026-12-12", label:"Sat Dec 12", tasks:[
    ["x2ci4","2ci4","2CI4 FINAL, 12:30 PM"],
    ["x2mt3","music","MUSIC 2MT3 FINAL, 4:00–5:00 PM, online quiz on Avenue (Quizzes → Final Exam). 60 questions in 60 minutes, one attempt. Grab food after 2CI4 and be logged in by 3:55"],
-   ["ev-2sh4-12","2sh4","Evening, light (~1 h): flip through the 2SH4 C++ notes (classes, Rule of Six, operator overloads) so tomorrow starts warm"]]},
+   ["ev-2sh4-12","2sh4","Evening, light (~1 h): 2SH4 recursion tracing (Pop-Up Lecture 1) + skim your notes from C++ reviews 1–4"]]},
   {date:"2026-12-13", label:"Sun Dec 13", tasks:[
-   ["rv-2sh4-d","2sh4","2SH4 C review: Practice Question Sets 1–8 again by hand, pointers and dynamic memory first"],
-   ["pe-2sh4-1","2sh4","2SH4 Exam 2005 (past-exams folder), timed at 2 hours, by hand, then check with the solution"],
-   ["rv-2sh4-e","2sh4","Evening: C++ classes, Rule of Six, operator overloads, L25 to end. Write one small class by hand"],
+   ["rv-2sh4-d","2sh4","2SH4 dynamic memory in C and C++ (~1.5 h): malloc/free vs new/delete, 2D and jagged arrays on the heap (L14–L16). Write the allocate + free code by hand"],
+   ["pe-2sh4-1","2sh4","2SH4 past final 2024 (Avenue, Exam Preparation), timed 2 h on paper: Q1 MC, Q2 code analysis, Q3 debugging. Skip the old long-coding Q4. Check with the solution"],
+   ["rv-2sh4-e","2sh4","Evening: redo the 2024 final mistakes, then 2 short 1-page coding questions by hand (a class with Rule of 4, a derived class with a virtual function)"],
    ["rv-2di4-m2","2di4","2DI4 (older material, quicker) practice book Modules 1–2 (numbers, Boolean algebra, K-maps)"]]},
   {date:"2026-12-14", label:"Mon Dec 14", tasks:[
-   ["pe-2sh4-2","2sh4","Morning: 2SH4 Exam 2006, timed, then check with the solution"],
-   ["mk-2sh4-1","2sh4","Afternoon: 2SH4 redo every mistake from Exams 2005 and 2006, then the Practice Set questions you missed. Eat, rest, go"],
+   ["pe-2sh4-2","2sh4","Morning: 2SH4 past final 2025 (or the next 2024+ one on Avenue), timed, by hand, check with the solution"],
+   ["mk-2sh4-1","2sh4","Afternoon: redo every mistake from both finals, then write the 4 special member functions from memory once more and say when each is called. Eat, rest, go"],
    ["x2sh4","2sh4","2SH4 FINAL, 7:30 PM"]]},
   {date:"2026-12-15", label:"Tue Dec 15", tasks:[
    ["pe-2di4-1","2di4","2DI4 past Test 1s (2009, 2010, 2013), timed, by hand, then check"],
@@ -436,8 +436,8 @@ const EXAMS = [
   start:"Light review only, after your other courses",
   review:[["rv-mt3-oh","Optional: go to one TA review office hour on Zoom (times above)"],["rv-mt3-1","Skim the Topics 1–6 notes and readings (midterm material)"],["rv-mt3-2","Skim the Topics 7–11 notes, readings and webinars (new since the midterm)"],["rv-mt3-3","Redo your quiz questions on Avenue to see the question style"]]},
  {id:"2sh4-final",c:"2sh4",kind:"Final",name:"COMPENG 2SH4 Final",iso:"2026-12-14",when:"Mon Dec 14, 7:30 PM",where:"Room posted end of November",length:"2 hours",weight:"35%. Need at least 30% on the final to pass the course",
-  covers:"Whole course: C basics, pointers, dynamic memory, OOD in C, C++ classes, special members, operator overloads. Confirm on Avenue.",
-  bring:"Past finals and review videos are under Exam Preparation on Avenue.",
+  covers:"90% C++, 10% C (Scott). Functions and pass by value/reference/pointer, classes, Rule of Six (know the 4 special members and when each is called), shallow vs deep copy, overloads, inheritance, composition, polymorphism, abstract class/interface, pointer arithmetic, const placement, DMA (2D and jagged arrays), recursion, UML. Format: Q1 MC, Q2 code analysis, Q3 debugging, short 1-page coding Q.",
+  bring:"Use the 2024+ past finals on Avenue (Exam Preparation). Ungraded practice assignments are coming.",
   start:"Thu Dec 3", phase:"finals"},
  {id:"2di4-final",c:"2di4",kind:"Final",name:"COMPENG 2DI4 Final",iso:"2026-12-17",when:"Thu Dec 17, 12:30 PM",where:"Room posted end of November",length:"2 hours 30 minutes",weight:"45%. Need at least 40% on the final to pass the course",
   covers:"Whole course: Modules 1–5 and any later modules, plus Labs 1–5. No calculator. Confirm on Avenue.",
@@ -581,7 +581,7 @@ function dayTasks(date,day){
   /* Priority (Yusuf, Nov 28): deadlines and exams first, then catch-up, then practice and exam prep, then lectures and tutorials last. Within each level, the course with the nearest final goes first. */
   const pr=t=>{const id=t.id;
     if(/^(as-|x)/.test(id)||(t.kind==="attend"&&/^Lab/.test(t.label)))return 0;
-    if(/^pj-2sh4-4/.test(id))return 0;if(/^pj-/.test(id))return 2.5;
+    if(/^pj-2sh4-[34]/.test(id))return 0;if(/^pj-/.test(id))return 2.5;
     if(t.kind==="study"&&!/^(rv-|pe-|pr-|hw9)/.test(id))return 2;
     if(t.kind==="study"||t.kind==="catchup")return 3;
     return 4};
@@ -636,11 +636,13 @@ const DETAILS={
  "rv-math-c2":{"title":"MATH 2Z03: Ch. 2 review (~2 h)","about":"First-order equations.","groups":[["Practice 2–3",[["rvq-math-2.1.21","Exercise 2.1.21"],["rvq-math-2.1.24","Exercise 2.1.24"],["rvq-math-2.2.24","Exercise 2.2.24"],["rvq-math-2.2.40","Exercise 2.2.40"],["rvq-math-2.3.24","Exercise 2.3.24"],["rvq-math-2.3.30","Exercise 2.3.30"],["rvq-math-2.7.4","Exercise 2.7.4"],["rvq-math-2.8.3","Exercise 2.8.3"]]],["Tests",[["rvq-math-st1b","Sample Test 1 and your Test 1: the Ch. 2 questions"]]]]},
  "rv-math-c3a":{"title":"MATH 2Z03: 3.1–3.5 review (~2 h)","about":"Higher-order linear equations.","groups":[["Practice 4–5",[["rvq-math-3.1.25","Exercise 3.1.25"],["rvq-math-3.1.27","Exercise 3.1.27"],["rvq-math-3.3.33","Exercise 3.3.33"],["rvq-math-3.3.36","Exercise 3.3.36"],["rvq-math-3.4.15","Exercise 3.4.15"],["rvq-math-3.4.36","Exercise 3.4.36"]]],["Tests",[["rvq-math-st1c","Your Test 1: the Ch. 3 questions"]]]]},
  "rv-2sh4-a":{"title":"COMPENG 2SH4: C basics, storage duration (~2 h)","about":"From the Practice Question Sets under Exam Preparation. Write each one yourself before opening the solution slide.","groups":[["Practice",[["rvq-2sh4-a-PS1","Practice Question Set 1: Problems 1–3"],["rvq-2sh4-a-PS2","Practice Question Set 2: Problems 1–3"]]]]},
- "rv-2sh4-b":{"title":"COMPENG 2SH4: Types, loops, arrays, strings (~2 h)","about":"From the Practice Question Sets under Exam Preparation. Write each one yourself before opening the solution slide.","groups":[["Practice",[["rvq-2sh4-b-PS3","Practice Question Set 3: Problems 1, 3, 4"],["rvq-2sh4-b-PS4","Practice Question Set 4: Problems 1–3"],["rvq-2sh4-b-PS5","Practice Question Set 5: Problems 2 and 3"]]]]},
- "rv-2sh4-c":{"title":"COMPENG 2SH4: Debugging and pointers (~2 h)","about":"From the Practice Question Sets under Exam Preparation. Write each one yourself before opening the solution slide.","groups":[["Practice",[["rvq-2sh4-c-PS6","Practice Question Set 6: Problems 1–2"],["rvq-2sh4-c-PS7","Practice Question Set 7: Problems 1–3"]]]]},
- "rv-2sh4-x1":{"title":"COMPENG 2SH4: quick touch, C basics (~1 h)","about":"Not a full review, just enough so C isn't cold on Dec 13. Paper only: read the question, write the answer, check the solution slide.","groups":[["Practice",[["rvq-2sh4-x1-PS1","Practice Question Set 1"],["rvq-2sh4-x1-PS2","Practice Question Set 2"],["rvq-2sh4-x1-PS3","Practice Question Set 3"],["rvq-2sh4-x1-PS4","Practice Question Set 4"]]]]},
- "rv-2sh4-x2":{"title":"COMPENG 2SH4: quick touch, pointers and dynamic memory (~1 h)","about":"The topics most past 2SH4 exams lean on. Trace by hand what each line does; check malloc/free pairs.","groups":[["Practice",[["rvq-2sh4-x2-PS6","Practice Question Set 6"],["rvq-2sh4-x2-PS7","Practice Question Set 7"],["rvq-2sh4-x2-PS8","Practice Question Set 8"]]]]},
- "rv-2sh4-d":{"title":"COMPENG 2SH4: Pointer arithmetic, dynamic memory, OOD in C (~2 h)","about":"From the Practice Question Sets under Exam Preparation. Write each one yourself before opening the solution slide.","groups":[["Practice",[["rvq-2sh4-d-PS8","Practice Question Set 8: Problems 1–5"],["rvq-2sh4-d-code","Rework the L13–L20 sample code"]]]]},
+ "rv-2sh4-b":{"title": "COMPENG 2SH4: C++ functions, references, pointers, const (~1.5 h)", "about": "Scott: the final is 90% C++, 10% C. Q1 MC, Q2 code analysis, Q3 debugging (same as 2024+ finals) and a short 1-page coding question. Use the lecture slides + PLVs; write by hand, then check.", "groups": [["Topics", [["rvq-2sh4-b-pass", "Pass by value vs reference (int&) vs explicit pointer (int*): predict what changes in main (L20)"], ["rvq-2sh4-b-cpp", "C vs C++ procedural syntax differences: cout/cin, new/delete, bool, references (L19–L20)"], ["rvq-2sh4-b-arith", "Pointer arithmetic on arrays: p+1, *(p+i), p[i], &arr[i] (L13)"], ["rvq-2sh4-b-dual", "Address-data duality: & and *, trace a short program's printouts (L11–L12)"], ["rvq-2sh4-b-const", "const placement: const int* p vs int* const p vs const int* const p, which line won't compile"]]]]},
+ "rv-2sh4-c":{"title": "COMPENG 2SH4: Inheritance, composition, polymorphism, UML (~1.5 h)", "about": "Scott: the final is 90% C++, 10% C. Q1 MC, Q2 code analysis, Q3 debugging (same as 2024+ finals) and a short 1-page coding question. Use the lecture slides + PLVs; write by hand, then check.", "groups": [["Topics", [["rvq-2sh4-c-inh", "Inheritance: base/derived, protected, constructor and destructor call order (L27)"], ["rvq-2sh4-c-comp", "Composition (has-a) vs inheritance (is-a) (L28)"], ["rvq-2sh4-c-poly", "Static vs dynamic binding: Base* p = new Derived; which function runs with and without virtual (L29)"], ["rvq-2sh4-c-abs", "Pure virtual, abstract class, interface; why the base destructor must be virtual (L30)"], ["rvq-2sh4-c-uml", "UML class diagrams: + - #, arrows for inheritance vs composition, read one and write the class"]]]]},
+ "rv-2sh4-x1":{"title": "COMPENG 2SH4: Classes and special member functions (~1.5 h)", "about": "Scott: the final is 90% C++, 10% C. Q1 MC, Q2 code analysis, Q3 debugging (same as 2024+ finals) and a short 1-page coding question. Use the lecture slides + PLVs; write by hand, then check.", "groups": [["Topics", [["rvq-2sh4-x1-cls", "Class syntax, public/private scope control, constructors and initializer lists (L21)"], ["rvq-2sh4-x1-4", "Write by hand: default constructor, copy constructor, copy assignment (self-check + delete old + deep copy), destructor (L22)"], ["rvq-2sh4-x1-when", "When is each one called? (pass by value, return by value, a = b, Foo b = a, end of scope, delete)"], ["rvq-2sh4-x1-six", "Rule of Six: the 4 above + move constructor + move assignment (L22)"], ["rvq-2sh4-x1-copy", "Shallow vs deep copy: draw the heap after a shallow copy and show the double delete"]]]]},
+ "rv-2sh4-x2":{"title": "COMPENG 2SH4: Overloads and ADTs (~1.5 h)", "about": "Scott: the final is 90% C++, 10% C. Q1 MC, Q2 code analysis, Q3 debugging (same as 2024+ finals) and a short 1-page coding question. Use the lecture slides + PLVs; write by hand, then check.", "groups": [["Topics", [["rvq-2sh4-x2-fo", "Function overloading: which version gets called (L23)"], ["rvq-2sh4-x2-oo", "Operator overloads: +, ==, [], << as member vs friend, return by reference (L23)"], ["rvq-2sh4-x2-stack", "Stack ADT class: push/pop/isEmpty with a heap array (L24)"], ["rvq-2sh4-x2-list", "Array List ADT: insert/remove/resize with Rule of 4 (L25)"]]]]},
+ "rv-2sh4-d":{"title": "COMPENG 2SH4: Dynamic memory in C and C++ (~1.5 h)", "about": "Scott: the final is 90% C++, 10% C. Q1 MC, Q2 code analysis, Q3 debugging (same as 2024+ finals) and a short 1-page coding question. Use the lecture slides + PLVs; write by hand, then check.", "groups": [["Topics", [["rvq-2sh4-d-c", "malloc/calloc/free vs new/delete and new[]/delete[] (L14, L19)"], ["rvq-2sh4-d-2d", "Allocate and free a 2D array with a double pointer (L15–L16)"], ["rvq-2sh4-d-jag", "Jagged array: each row a different length, free in the right order (L16)"], ["rvq-2sh4-d-leak", "Spot leaks and dangling pointers in a short snippet (debugging-question style)"], ["rvq-2sh4-d-rec", "Recursion: trace the call stack for a small recursive function (Pop-Up Lecture 1)"]]]]},
+ "pe-2sh4-1":{"title": "COMPENG 2SH4: Past final 2024, timed", "about": "Scott: the final is 90% C++, 10% C. Q1 MC, Q2 code analysis, Q3 debugging (same as 2024+ finals) and a short 1-page coding question. Use the lecture slides + PLVs; write by hand, then check.", "groups": [["Do", [["rvq-2sh4-pe1-get", "Download the 2024+ past finals from Avenue (Exam Preparation)"], ["rvq-2sh4-pe1-q1", "Q1 multiple choice"], ["rvq-2sh4-pe1-q2", "Q2 code analysis"], ["rvq-2sh4-pe1-q3", "Q3 debugging"], ["rvq-2sh4-pe1-chk", "Check with the solution and list every mistake"]]]]},
+ "pe-2sh4-2":{"title": "COMPENG 2SH4: Past final 2025 (or next 2024+), timed", "about": "Scott: the final is 90% C++, 10% C. Q1 MC, Q2 code analysis, Q3 debugging (same as 2024+ finals) and a short 1-page coding question. Use the lecture slides + PLVs; write by hand, then check.", "groups": [["Do", [["rvq-2sh4-pe2-q1", "Q1 multiple choice"], ["rvq-2sh4-pe2-q2", "Q2 code analysis"], ["rvq-2sh4-pe2-q3", "Q3 debugging"], ["rvq-2sh4-pe2-chk", "Check with the solution and list every mistake"]]]]},
  "rv-stats-c4":{"title":"STATS 3Y03: Ch. 4 review (~2 h)","about":"The full posted list for 4.5–4.7 had 21 problems; with these you'll have done well over half. Redo the essentials you starred first.","groups":[["Redo",[["rvq-stats-redo4","The Ch. 4 essential problems you got wrong or starred"]]],["New from the full list",[["rvq-stats-4.5.9","Exercise 4.5.9"],["rvq-stats-4.5.11","Exercise 4.5.11"],["rvq-stats-4.6.3","Exercise 4.6.3"],["rvq-stats-4.7.7","Exercise 4.7.7"],["rvq-stats-4.7.9","Exercise 4.7.9"]]]]},
  "rv-stats-c5":{"title":"STATS 3Y03: Ch. 5 review (~2 h)","about":"Joint distributions, covariance and correlation, linear combinations. These bring you past half of the full 5.1, 5.4 and 5.6 lists.","groups":[["Redo",[["rvq-stats-redo5","The Ch. 5 essential problems you got wrong or starred"]]],["New from the full list",[["rvq-stats-5.1.3","Exercise 5.1.3"],["rvq-stats-5.1.5","Exercise 5.1.5"],["rvq-stats-5.1.7","Exercise 5.1.7"],["rvq-stats-5.4.2","Exercise 5.4.2"],["rvq-stats-5.4.10","Exercise 5.4.10"],["rvq-stats-5.6.2","Exercise 5.6.2"],["rvq-stats-5.6.3","Exercise 5.6.3"]]]]},
  "rv-stats-c67":{"title":"STATS 3Y03: Ch. 6–7 review (~2.5 h)","about":"Descriptive statistics, plots, sampling distributions, CLT, estimators.","groups":[["Redo",[["rvq-stats-redo67","The Ch. 6–7 essential problems you got wrong or starred"]]],["New from the full list",[["rvq-stats-6.1.1","Exercise 6.1.1"],["rvq-stats-6.1.2","Exercise 6.1.2"],["rvq-stats-6.2.1","Exercise 6.2.1"],["rvq-stats-6.2.3","Exercise 6.2.3"],["rvq-stats-6.3.1","Exercise 6.3.1"],["rvq-stats-6.3.2","Exercise 6.3.2"],["rvq-stats-6.3.3","Exercise 6.3.3"],["rvq-stats-6.7.2","Exercise 6.7.2"],["rvq-stats-7.2.1","Exercise 7.2.1"],["rvq-stats-7.2.2","Exercise 7.2.2"],["rvq-stats-7.3.1","Exercise 7.3.1"],["rvq-stats-7.3.6","Exercise 7.3.6"]]]]},
