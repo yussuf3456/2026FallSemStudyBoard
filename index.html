@@ -340,10 +340,9 @@ const PHASES = [
    ["bk-2ci4-m7a","2ci4","2CI4 practice book: pick up at 7.4, finish 7.4–7.7 (phasors, impedance). Use the 7.4 Explained PDF"],
    ["bk-2ci4-m7b","2ci4","2CI4 practice book: Module 7 problems 7.8–7.14 (phasor diagrams, nodal, mesh, Thevenin)"]]},
   {date:"2026-12-06", label:"Sun Dec 6", tasks:[
-   ["bk-2ci4-m8","2ci4","2CI4 practice book: Module 8 problems 8.1–8.7 (AC power)"],
-   ["as-2ci4-ad3","2ci4","AD3 Homework 3 (RLC), now due Mon Dec 7. Do it today so Monday is free"],
-   ["pj-2sh4-2","2sh4","2SH4 project, big session: get the core features working. CODE FREEZE is Mon Dec 7, 11:59 PM"],
-   ["rv-2sh4-a","2sh4","2SH4 review (~1.5 h): C basics and storage duration, Practice Question Sets 1–2 by hand"]]},
+   ["bk-2ci4-m8","2ci4","TONIGHT #3 (if time): 2CI4 practice book Module 8, 8.1–8.7 (AC power). Whatever is left turns red and carries into Monday"],
+   ["as-2ci4-ad3","2ci4","TONIGHT #1: AD3 Homework 3 (RLC), due Mon Dec 7. Finish and submit tonight so Monday is free"],
+   ["pj-2sh4-2","2sh4","TONIGHT #2: 2SH4 project, get the core features working and push to GitHub. CODE FREEZE is tomorrow (Mon) 11:59 PM"]]},
   {date:"2026-12-07", label:"Mon Dec 7", tasks:[
    ["bk-2ci4-m34","2ci4","2CI4 practice book: Modules 3–4 (nodal, mesh, superposition, Thevenin, max power)"],
    ["pj-2sh4-3","2sh4","2SH4 project CODE FREEZE tonight 11:59 PM: finish features, test, fix leaks, push ALL code to GitHub and upload the .txt to the Avenue dropbox. Commits after this are ignored. Also check AD3 HW3 is submitted (due today)"],
@@ -581,7 +580,7 @@ function dayTasks(date,day){
   /* Priority (Yusuf, Nov 28): deadlines and exams first, then catch-up, then practice and exam prep, then lectures and tutorials last. Within each level, the course with the nearest final goes first. */
   const pr=t=>{const id=t.id;
     if(/^(as-|x)/.test(id)||(t.kind==="attend"&&/^Lab/.test(t.label)))return 0;
-    if(/^pj-2sh4-[34]/.test(id))return 0;if(/^pj-/.test(id))return 2.5;
+    if(/^pj-2sh4-[234]/.test(id))return 0;if(/^pj-/.test(id))return 2.5;
     if(t.kind==="study"&&!/^(rv-|pe-|pr-|hw9)/.test(id))return 2;
     if(t.kind==="study"||t.kind==="catchup")return 3;
     return 4};
