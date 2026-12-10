@@ -157,7 +157,7 @@ details.past{margin-top:28px;border-top:1px solid var(--line,#3334);padding-top:
 <div class="wrap">
   <header>
     <h1>Fall 2026 Study Board</h1>
-    <p class="sub">Reset Thu Dec 10 (missed Dec 8–9 for the 2CI4 in-class review): one course at a time until each final. Thu: 2SH4 peer review doc (extended to tonight), MATH A6, 2CI4 mock final. Fri: one 2CI4 past final + summary, then 2SH4 L23–25. Sat: 2CI4 final, 2MT3 quiz, then 2SH4 L27–29. Sun–Mon: 2SH4 L30, 2024+ past finals, quick old-C review, 2SH4 final Mon 7:30 PM. Tue–Wed: 2DI4 Modules 7, 8, 9 + review of 1–4, the Fall 2026 midterm and a timed mock final before the 2DI4 final Thu. Dropped to make room: the second 2CI4 past final, the timed 2CI4 midterm redo, old 2DI4 Test 1s/2s. Anything you skip turns red and stays at the top until you tick it.</p>
+    <p class="sub">Reset Thu Dec 10 (missed Dec 8–9 for the 2CI4 in-class review): one course at a time until each final. Thu: 2SH4 peer review doc (extended to tonight), MATH A6, 2CI4 mock final. Fri: one 2CI4 past final + summary, then 2SH4 L23–25. Sat: 2CI4 final, 2MT3 quiz, then 2SH4 L27–29. Sun–Mon: 2SH4 L30, 2024+ past finals, quick old-C review, 2SH4 final Mon 7:30 PM. Every block is now a COMPLETE module or lecture chunk. Tue–Wed: 2DI4 Modules 7, 8, 9 complete + practice book Modules 1–5 complete + a timed mock final before the 2DI4 final Thu. STATS: lectures in 5 complete chunks Dec 17–19. Dropped to make room: the second 2CI4 past final, the timed 2CI4 midterm redo, old 2DI4 Test 1s/2s. Anything you skip turns red and stays at the top until you tick it.</p>
     <div class="links">
       <a href="https://avenue.cllmcmaster.ca/d2l/home" target="_blank" rel="noopener">Avenue to Learn</a>
       <a href="https://claude.ai/artifact/4ouvwWyM1dZXHYdhSbyjY6" target="_blank" rel="noopener">Full catch-up plan</a>
@@ -354,46 +354,46 @@ const PHASES = [
   {date:"2026-12-10", label:"Thu Dec 10", tasks:[
    ["pj-2sh4-4","2sh4","FIRST: 2SH4 project Peer Review Document (~1 h). Extended to TONIGHT Thu 11:59 PM: push to GitHub AND upload to the Avenue dropbox. Don't commit code"],
    ["as-math-a6","math","Assignment 6 on Childsmath, due tonight 11:29 PM (quick)"],
-   ["pe-2ci4-mock","2ci4","MAIN BLOCK: 2CI4 mock final (end of the practice book), timed at 2.5 hours, formula sheet only. Then go over every mistake"]]},
+   ["pe-2ci4-mock","2ci4","MAIN BLOCK: 2CI4 mock final (end of the practice book), timed at 2.5 hours, formula sheet only. Then go over every mistake"],
+   ["bk-2di4-m6","2di4","2DI4 practice book Module 6 COMPLETE (6.1–6.5, state reduction + FSM design). 6.1–6.3 done in the 2DI4 chat, finish 6.4–6.5"]]},
   {date:"2026-12-11", label:"Fri Dec 11", tasks:[
    ["as-stats-a7","stats","Assignment 7 on Childsmath, due tonight 11:29 PM (quick)"],
    ["pe-2ci4-1","2ci4","2CI4 past final from Avenue, timed at 2.5 hours, then every mistake"],
    ["rv-2ci4-all","2ci4","2CI4 one-page summary of what's NOT on the formula sheet (τ, ζ/ω₀ links, Z_L = jωL, Z_C = 1/(jωC), C/L combinations, AC max power), and skim your marked midterm + weak-spots PDF while you write it"],
-   ["rv-2sh4-b","2sh4","2SH4 NEW material 2 (~1.5 h): L23–L25, function and operator overloads, Stack and Array List ADTs. Then sleep early"]]},
+   ["rv-2sh4-b","2sh4","2SH4 L23–L25 COMPLETE (~1.5 h): Class Design III (function and operator overloads), ADT Design Activities 1–2 (Stack, Array List). Then sleep early"]]},
   {date:"2026-12-12", label:"Sat Dec 12", tasks:[
    ["x2ci4","2ci4","2CI4 FINAL, 12:30 PM"],
    ["x2mt3","music","MUSIC 2MT3 FINAL, 4:00–5:00 PM, online quiz on Avenue (Quizzes → Final Exam). 60 questions in 60 minutes, one attempt. Grab food after 2CI4 and be logged in by 3:55"],
-   ["rv-2sh4-x2","2sh4","Evening (~1.5 h): 2SH4 NEW material 3: L27–L29, inheritance, composition, polymorphism (static vs dynamic binding, virtual)"]]},
+   ["rv-2sh4-x2","2sh4","Evening: 2SH4 L27–L29 COMPLETE (~1.5 h): C++ OOD features, inheritance, composition, polymorphism (static vs dynamic binding, virtual)"]]},
   {date:"2026-12-13", label:"Sun Dec 13", tasks:[
-   ["rv-2sh4-c","2sh4","2SH4 NEW material 4 (~1.5 h): L30 abstract class and interface, UML diagrams, Pop-Up Lecture 1 recursion"],
+   ["rv-2sh4-c","2sh4","2SH4 L30–L31 COMPLETE (~2 h): abstract classes and interfaces, exceptions and fault recovery, plus UML diagrams and Pop-Up Lecture 1 recursion"],
    ["pe-2sh4-1","2sh4","2SH4 past final 2024 (Avenue, Exam Preparation), timed 2 h on paper: Q1 MC, Q2 code analysis, Q3 debugging. Skip the old long-coding Q4. Check with the solution"],
    ["rv-2sh4-e","2sh4","Evening: redo the 2024 final mistakes, then 2 short 1-page coding questions by hand (a class with Rule of 4, a derived class with a virtual function)"]]},
   {date:"2026-12-14", label:"Mon Dec 14", tasks:[
-   ["rv-2sh4-d","2sh4","Morning (~1 h): 2SH4 old C quick review (10% of the exam): pointer arithmetic, & and *, const placement, malloc/free vs new/delete, 2D arrays on the heap (L11–L16)"],
+   ["rv-2sh4-d","2sh4","Morning: 2SH4 old C, L11–L16 COMPLETE (~1.5 h, 10% of the exam): address-data duality, pointers, pointer arithmetic, const, DMA, 2D and jagged arrays"],
    ["pe-2sh4-2","2sh4","Morning: 2SH4 past final 2025 (or the next 2024+ one on Avenue), timed, by hand, check with the solution"],
    ["mk-2sh4-1","2sh4","Afternoon: redo every mistake from both finals, then write the 4 special member functions from memory once more and say when each is called. Eat, rest, go"],
    ["x2sh4","2sh4","2SH4 FINAL, 7:30 PM"]]},
   {date:"2026-12-15", label:"Tue Dec 15", tasks:[
-   ["nw-2di4-m7","2di4","2DI4 NEW Module 7 (~1.5 h): digital data and error detection, parity generator/checker, sequence detector (slides + Tutorial 9), then Module 7 Problems 1–4"],
-   ["nw-2di4-m8","2di4","2DI4 NEW Module 8 (~2 h): memory, RAM, memory decoding, ROM (slides + Tutorial 10), then the Module 8 recommended problems (starred first, solutions on Avenue)"],
-   ["rv-2di4-m34","2di4","2DI4 REVIEW Modules 3–4 (~2 h): combinational logic, Verilog, ROM/PLA. Practice book + starred problems"],
-   ["rv-2di4-m1","2di4","2DI4 REVIEW Modules 1–2 quick pass (number systems, Boolean algebra, K-maps), most important problems only"]]},
+   ["nw-2di4-m7","2di4","2DI4 Module 7 COMPLETE (~1.5 h): digital data and error detection, parity generator/checker (slides + Tutorial 9), all Module 7 Problems 1–4"],
+   ["nw-2di4-m8","2di4","2DI4 Module 8 COMPLETE (~2 h): memory, RAM, memory decoding, ROM (slides + Tutorial 10), all 12 Module 8 problems"],
+   ["bk-2di4-m12","2di4","2DI4 practice book Modules 1 and 2 COMPLETE (~2 h): all 16 problems (number systems, Boolean algebra, canonical forms, K-maps)"],
+   ["bk-2di4-m34","2di4","2DI4 practice book Modules 3 and 4 COMPLETE (~2 h): all 11 problems (combinational logic, Verilog, programmable logic)"]]},
   {date:"2026-12-16", label:"Wed Dec 16", tasks:[
-   ["nw-2di4-m9","2di4","2DI4 NEW Module 9 (~1.5 h): register transfer level (RTL) design, slides + Tutorial 11, then textbook 8.11, 8.30 and a few of 8.31(a–o)"],
-   ["nw-2di4-m10","2di4","2DI4 Fall 2026 MIDTERM (Avenue > Exams), timed, check with the solution rubric. Redo misses"],
-   ["pe-2di4-3","2di4","2DI4 MOCK FINAL, timed 2.5 h, closed notes: two starred problems from every module (practice book for 1–6, recommended problems for 7–9), mixed order, by hand. Then mark it and add every miss to the redo list"],
+   ["nw-2di4-m9","2di4","2DI4 Module 9 COMPLETE (~2 h): RTL design (slides + Tutorial 11), textbook 8.11, 8.30 and 8.31(a–o)"],
+   ["bk-2di4-m5","2di4","2DI4 practice book Module 5 COMPLETE (~1.5 h): all 7 problems (latches, flip-flops, registers, counters)"],
+   ["pe-2di4-3","2di4","2DI4 MOCK FINAL, timed 2.5 h, closed notes: two starred problems from every module (practice book for 1–6, recommended problems for 7–9), mixed order, by hand. Then mark it and redo every miss"],
    ["rv-2di4-fin","2di4","2DI4 one page of methods per module, plus Labs 1–5. Sleep early"]]},
   {date:"2026-12-17", label:"Thu Dec 17", tasks:[
    ["x2di4","2di4","2DI4 FINAL, 12:30 PM"],
-   ["rv-stats-sf1","stats","Evening: STATS sample final by topic, first half. For each question, do its textbook twins"],
-   ["rv-stats-c4","stats","STATS (~1.5 h): Ch. 2–8 quick pass, only the question types you lost marks on in Midterms 1 and 2"]]},
+   ["rv-stats-k1","stats","Evening: STATS chunk 1, L1–L10 COMPLETE (~2 h): Ch. 2–4.4, probability, discrete and first continuous distributions. Its sample-final twins + Midterm 1 misses"],
+   ["rv-stats-k2","stats","Evening: STATS chunk 2, L11–L19 COMPLETE (~2 h): normal and exponential, joint distributions, descriptive stats, sampling and CLT. Its sample-final twins + Midterm 2 misses"]]},
   {date:"2026-12-18", label:"Fri Dec 18", tasks:[
-   ["pr-stats-9b","stats","STATS Ch. 9 (hypothesis tests): the 9 suggested 9.1–9.2 exercises, then the rest of Ch. 9, one YouTube video per section"],
-   ["rv-stats-sf2","stats","STATS sample final by topic, second half"],
-   ["pe-stats-1","stats","STATS sample final, timed at 2.5 hours, then every mistake"],
-   ["rv-stats-c8","stats","STATS (~1.5 h): Ch. 8 confidence intervals, redo the ones you missed"]]},
+   ["rv-stats-k3","stats","STATS chunk 3, L20–L25 COMPLETE (~2 h): Ch. 8 confidence intervals (z, t, χ², proportions). Its sample-final twins"],
+   ["rv-stats-k4","stats","STATS chunk 4, L26–L34 COMPLETE (~2.5 h): Ch. 9 hypothesis tests, the suggested 9.1–9.2 exercises, then the rest. Its sample-final twins"],
+   ["pe-stats-1","stats","STATS sample final, timed at 2.5 hours, then every mistake"]]},
   {date:"2026-12-19", label:"Sat Dec 19", tasks:[
-   ["rv-stats-last","stats","Morning: STATS one-page sheet (every distribution, interval and test) and your mistake list, light"],
+   ["rv-stats-k5","stats","Morning, light: STATS chunk 5, L35–L38 review sessions COMPLETE, then a one-page sheet (every distribution, interval and test) and your mistake list"],
    ["xstats","stats","STATS FINAL, 4:00 PM"],
    ["p8m","math","Evening: MATH 4.4 and later (new since Test 2): one YouTube video per section, then Practice 8 4.4.54, 4.4.57, 4.4.69"],
    ["rv-math-c3b","math","Evening: MATH (~1.5 h) 3.6–4.3 review, redo the Test 2 problems you lost marks on"]]},
@@ -611,6 +611,15 @@ const sHw=secs=>secs.map(x=>["hw-stats-"+x,"Section "+x+" exercises: "+SH[x]]);
 const sGroups=secs=>secs.map(x=>{const ps=expandProbs(SH[x]);return [(x==="HT"?"Hypothesis testing":"Section "+x)+" ("+ps.length+(ps.length>1?" problems)":" problem)"),ps.map(q=>["hw-stats-p"+q,(q.startsWith("Ex")?q:"Exercise "+q)+(PT[q]?": "+PT[q]:"")])]});
 const lecs=(c,a,b)=>{const o=[];for(let i=a;i<=b;i++)o.push(["lec-"+c+"-"+i,"Lecture "+i]);return o};
 const DETAILS={
+ "bk-2di4-m6":{"title": "COMPENG 2DI4 practice book: Module 6 complete", "about": "State reduction and FSM design (Module 6 slides Parts 1–2). Every problem in the module, by hand.", "groups": [["Practice book Module 6", [["rvq-2di4-pb6.1", "Problem 6.1"], ["rvq-2di4-pb6.2", "Problem 6.2"], ["rvq-2di4-pb6.3", "Problem 6.3"], ["rvq-2di4-pb6.4", "Problem 6.4"], ["rvq-2di4-pb6.5", "Problem 6.5"]]]]},
+ "bk-2di4-m12":{"title": "COMPENG 2DI4 practice book: Modules 1–2 complete (~2 h)", "about": "Every problem in both modules, by hand, no calculator. Check with the answers at the back of each module.", "groups": [["Module 1: number systems, Boolean algebra", [["rvq-2di4-pb1.1", "Problem 1.1"], ["rvq-2di4-pb1.2", "Problem 1.2"], ["rvq-2di4-pb1.3", "Problem 1.3"], ["rvq-2di4-pb1.4", "Problem 1.4"], ["rvq-2di4-pb1.5", "Problem 1.5"], ["rvq-2di4-pb1.6", "Problem 1.6"], ["rvq-2di4-pb1.7", "Problem 1.7"], ["rvq-2di4-pb1.8", "Problem 1.8"], ["rvq-2di4-pb1.9", "Problem 1.9"]]], ["Module 2: canonical forms, K-maps", [["rvq-2di4-pb2.1", "Problem 2.1"], ["rvq-2di4-pb2.2", "Problem 2.2"], ["rvq-2di4-pb2.3", "Problem 2.3"], ["rvq-2di4-pb2.4", "Problem 2.4"], ["rvq-2di4-pb2.5", "Problem 2.5"], ["rvq-2di4-pb2.6", "Problem 2.6"], ["rvq-2di4-pb2.7", "Problem 2.7"]]]]},
+ "bk-2di4-m34":{"title": "COMPENG 2DI4 practice book: Modules 3–4 complete (~2 h)", "about": "Every problem in both modules, by hand. Check with the answers at the back of each module.", "groups": [["Module 3: combinational logic", [["rvq-2di4-pb3.1", "Problem 3.1"], ["rvq-2di4-pb3.2", "Problem 3.2"], ["rvq-2di4-pb3.3", "Problem 3.3"], ["rvq-2di4-pb3.4", "Problem 3.4"], ["rvq-2di4-pb3.5", "Problem 3.5"], ["rvq-2di4-pb3.6", "Problem 3.6"], ["rvq-2di4-pb3.7", "Problem 3.7"]]], ["Module 4: Verilog and programmable logic", [["rvq-2di4-pb4.1", "Problem 4.1"], ["rvq-2di4-pb4.2", "Problem 4.2"], ["rvq-2di4-pb4.3", "Problem 4.3"], ["rvq-2di4-pb4.4", "Problem 4.4"]]]]},
+ "bk-2di4-m5":{"title": "COMPENG 2DI4 practice book: Module 5 complete (~1.5 h)", "about": "Latches, flip-flops, registers and counters. Every problem, by hand. The 5.4–5.6 Explained PDFs are in project files 2di4/.", "groups": [["Module 5", [["rvq-2di4-pb5.1", "Problem 5.1"], ["rvq-2di4-pb5.2", "Problem 5.2"], ["rvq-2di4-pb5.3", "Problem 5.3"], ["rvq-2di4-pb5.4", "Problem 5.4"], ["rvq-2di4-pb5.5", "Problem 5.5"], ["rvq-2di4-pb5.6", "Problem 5.6"], ["rvq-2di4-pb5.7", "Problem 5.7"]]]]},
+ "rv-stats-k1":{"title": "STATS 3Y03 chunk 1: L1–L10 complete (~2 h)", "about": "Ch. 2–4.4. Lectures as a quick skim (or YouTube), then practice: the prof writes each final question as a twin of a sample-final question.", "groups": [["Lectures", lecs("stats",1,10)], ["Practice", [["rvq-stats-k1-tw", "Sample-final questions on these chapters, then their textbook twins"], ["rvq-stats-k1-mk", "Your midterm/homework misses on these chapters"]]]]},
+ "rv-stats-k2":{"title": "STATS 3Y03 chunk 2: L11–L19 complete (~2 h)", "about": "4.5–Ch. 7. Skim, then practice the twins.", "groups": [["Lectures", lecs("stats",11,19)], ["Practice", [["rvq-stats-k2-tw", "Sample-final questions on these chapters, then their textbook twins"], ["rvq-stats-k2-mk", "Your midterm/homework misses on these chapters"]]]]},
+ "rv-stats-k3":{"title": "STATS 3Y03 chunk 3: L20–L25 complete (~2 h)", "about": "Ch. 8 confidence intervals. Know which interval to use when.", "groups": [["Lectures", lecs("stats",20,25)], ["Practice", [["rvq-stats-k3-tw", "Sample-final questions on these chapters, then their textbook twins"], ["rvq-stats-k3-mk", "Your midterm/homework misses on these chapters"]]]]},
+ "rv-stats-k4":{"title": "STATS 3Y03 chunk 4: L26–L34 complete (~2.5 h)", "about": "Ch. 9 hypothesis tests, newest material.", "groups": [["Lectures", lecs("stats",26,34)], ["Practice", [["rvq-stats-k4-tw", "Sample-final questions on these chapters, then their textbook twins"], ["rvq-stats-k4-mk", "Your midterm/homework misses on these chapters"], ["rvq-stats-k4-9", "Suggested 9.1–9.2 exercises"]]]]},
+ "rv-stats-k5":{"title": "STATS 3Y03 chunk 5: review sessions L35–L38 (light)", "about": "The prof's own review sessions, then one page of every distribution, interval and test.", "groups": [["Lectures", lecs("stats",35,38)], ["Finish", [["rvq-stats-k5-sheet", "One-page sheet"], ["rvq-stats-k5-mk", "Mistake list from the sample final"]]]]},
  hw9:{"title":"STATS 3Y03: Ch. 9 homework (~2 h)","about":"Hypothesis tests, from the prof's suggested 9.1–9.2 list (posted Nov 10). The other 6 are on your Ch. 9 review day, so you'll have done all 15.","groups":[["Suggested exercises",[["rvq-stats-9.1.3","Exercise 9.1.3"],["rvq-stats-9.1.5","Exercise 9.1.5"],["rvq-stats-9.1.7","Exercise 9.1.7"],["rvq-stats-9.1.10","Exercise 9.1.10"],["rvq-stats-9.2.1","Exercise 9.2.1"],["rvq-stats-9.2.4","Exercise 9.2.4"],["rvq-stats-9.2.6","Exercise 9.2.6"],["rvq-stats-9.2.8","Exercise 9.2.8"],["rvq-stats-9.2.10","Exercise 9.2.10"]]]]},
  "mt-b":{"title": "MATH 2Z03: 4.3 for Test 2 (~2 h)", "about": "No lecture recordings: one short video on the unit step and second shifting theorem, then straight into the problems.", "videos": [["Khan Academy: Laplace transform of the unit step function", "https://www.youtube.com/watch?v=4Mr7aEHQr8E"]], "groups": [["Practice 8", [["hw-math-4.3.39", "Exercise 4.3.39"], ["hw-math-4.3.75", "Exercise 4.3.75"]]]]},
  "rv-stats-c2":{"title":"STATS 3Y03: Ch. 2 review (~2.5 h)","about":"Probability. The 20 most important of the prof's 61 suggested Ch. 2 exercises (one or two per section), plus your Test 1 mistakes.","groups":[["Redo",[["rvq-stats-t1a","Test 1: the Ch. 2 questions you got wrong (Q3, Q4, Q6)"]]],["Suggested exercises",[["rvq-stats-2.1.13","Exercise 2.1.13"],["rvq-stats-2.1.26","Exercise 2.1.26"],["rvq-stats-2.2.4","Exercise 2.2.4"],["rvq-stats-2.2.10","Exercise 2.2.10"],["rvq-stats-2.2.14","Exercise 2.2.14"],["rvq-stats-2.3.5","Exercise 2.3.5"],["rvq-stats-2.3.11","Exercise 2.3.11"],["rvq-stats-2.3.17","Exercise 2.3.17"],["rvq-stats-2.4.6","Exercise 2.4.6"],["rvq-stats-2.4.9","Exercise 2.4.9"],["rvq-stats-2.5.3","Exercise 2.5.3"],["rvq-stats-2.5.9","Exercise 2.5.9"],["rvq-stats-2.6.3","Exercise 2.6.3"],["rvq-stats-2.6.7","Exercise 2.6.7"],["rvq-stats-2.6.11","Exercise 2.6.11"],["rvq-stats-2.7.3","Exercise 2.7.3"],["rvq-stats-2.7.7","Exercise 2.7.7"],["rvq-stats-2.7.11","Exercise 2.7.11"],["rvq-stats-2.8.4","Exercise 2.8.4"],["rvq-stats-2.8.9","Exercise 2.8.9"]]]]},
