@@ -157,7 +157,7 @@ details.past{margin-top:28px;border-top:1px solid var(--line,#3334);padding-top:
 <div class="wrap">
   <header>
     <h1>Fall 2026 Study Board</h1>
-    <p class="sub">Crunch time (updated Mon Dec 7): 2DI4 new Modules 6–9 come first (Module 10 is empty on Avenue), Dec 7–11, then review of Modules 1–4. 2SH4 project CODE FREEZE is Mon Dec 7 11:59 PM (peer review doc Wed Dec 9). 2SH4: new C++ material (L19 onward) Dec 8–11 first, then old C review Dec 12–13, then the 2024+ past finals. 3–5 blocks a day, ordered by how much each course matters: 2CI4, then 2DI4 (weakest, needs 40% on the final), the 2SH4 project and final, STATS, MATH. Before every final: practice exams, then a mistake redo. 2CI4 gets a mock + 2 past finals + a past midterm; 2DI4 gets 2 past-test sets + a timed mock final; 2SH4 gets the 2024+ past finals; STATS the sample final with its twins; MATH 2 practice finals. Dec 6–11 is still mostly 2CI4, with a short 2SH4 slot most days and 2DI4 kept warm. If a day runs long, drop the last block. Anything you skip turns red and stays at the top until you tick it.</p>
+    <p class="sub">Reset Thu Dec 10 (missed Dec 8–9 for the 2CI4 in-class review): one course at a time until each final. Thu: 2SH4 peer review doc (extended to tonight), MATH A6, 2CI4 mock final. Fri: one 2CI4 past final + summary. Sat: 2CI4 final, 2MT3 quiz, then 2SH4 L23–25. Sun–Mon: rest of new 2SH4 C++ (L27–30), 2024+ past finals, quick old-C review, 2SH4 final Mon 7:30 PM. Tue–Wed: 2DI4 Modules 7, 8, 9 + review of 1–4, the Fall 2026 midterm and a timed mock final before the 2DI4 final Thu. Dropped to make room: the second 2CI4 past final, the timed 2CI4 midterm redo, old 2DI4 Test 1s/2s. Anything you skip turns red and stays at the top until you tick it.</p>
     <div class="links">
       <a href="https://avenue.cllmcmaster.ca/d2l/home" target="_blank" rel="noopener">Avenue to Learn</a>
       <a href="https://claude.ai/artifact/4ouvwWyM1dZXHYdhSbyjY6" target="_blank" rel="noopener">Full catch-up plan</a>
@@ -349,46 +349,39 @@ const PHASES = [
    ["nw-2di4-m6","2di4","2DI4 NEW Module 6 (~2 h): synchronous design, state reduction, mod-n up/down counter, FSM design (slides Parts 1–2), then the Module 6 recommended problems"]]},
   {date:"2026-12-08", label:"Tue Dec 8", tasks:[
    ["bk-2ci4-buf","2ci4","2CI4: quick pass of Modules 1–2, then redo Module 5 (C, L, energy) without looking. Book done"],
-   ["pe-2ci4-mock","2ci4","2CI4 mock final (end of the practice book), timed at 2.5 hours, formula sheet only. Then every mistake"],
-   ["rv-2sh4-x1","2sh4","2SH4 NEW material 1 (~2 h): L19–L22, C to C++, procedural C++, pass by value / reference / pointer, classes, the 4 special member functions + Rule of Six, shallow vs deep copy. Short YouTube + write it by hand"],
-   ["nw-2di4-m7","2di4","2DI4 NEW Module 7 (~1.5 h): digital data and error detection, parity generator/checker, sequence detector (slides + Tutorial 9), then Module 7 Problems 1–4"]]},
-  {date:"2026-12-09", label:"Wed Dec 9", tasks:[
-   ["pj-2sh4-4","2sh4","2SH4 project Peer Review Document (~1 h): push to GitHub AND upload to the Avenue dropbox by 11:59 PM. Code is already frozen, don't commit code"],
-   ["pe-2ci4-1","2ci4","2CI4 past final from Avenue, timed at 2.5 hours, then every mistake"],
-   ["nw-2di4-m8","2di4","2DI4 NEW Module 8 (~2 h): memory, RAM, memory decoding, ROM (slides + Tutorial 10), then the Module 8 recommended problems (starred first, solutions on Avenue)"],
-   ["rv-2sh4-b","2sh4","2SH4 NEW material 2 (~1.5 h): L23–L25, function and operator overloads, Stack and Array List ADTs"]]},
+   ["rv-2sh4-x1","2sh4","2SH4 NEW material 1 (~2 h): L19–L22, C to C++, procedural C++, pass by value / reference / pointer, classes, the 4 special member functions + Rule of Six, shallow vs deep copy. Short YouTube + write it by hand"]]},
+  {date:"2026-12-09", label:"Wed Dec 9", tasks:[]},
   {date:"2026-12-10", label:"Thu Dec 10", tasks:[
+   ["pj-2sh4-4","2sh4","FIRST: 2SH4 project Peer Review Document (~1 h). Extended to TONIGHT Thu 11:59 PM: push to GitHub AND upload to the Avenue dropbox. Don't commit code"],
    ["as-math-a6","math","Assignment 6 on Childsmath, due tonight 11:29 PM (quick)"],
-   ["pe-2ci4-2","2ci4","2CI4 a different past final, timed, then every mistake"],
-   ["pe-2ci4-0","2ci4","2CI4 past midterm, timed, then every mistake"],
-   ["rv-2sh4-x2","2sh4","2SH4 NEW material 3 (~1.5 h): L27–L29, inheritance, composition, polymorphism (static vs dynamic binding, virtual)"],
-   ["nw-2di4-m9","2di4","2DI4 NEW Module 9 (~2 h): register transfer level (RTL) design, slides + Tutorial 11, then Module 9 problems: textbook 8.11, 8.30, 8.31(a–o)"]]},
+   ["pe-2ci4-mock","2ci4","MAIN BLOCK: 2CI4 mock final (end of the practice book), timed at 2.5 hours, formula sheet only. Then go over every mistake"]]},
   {date:"2026-12-11", label:"Fri Dec 11", tasks:[
    ["as-stats-a7","stats","Assignment 7 on Childsmath, due tonight 11:29 PM (quick)"],
-   ["mk-2ci4-1","2ci4","2CI4 mistake list: redo only what you still get wrong"],
-   ["rv-2ci4-all","2ci4","2CI4 one-page summary of what's NOT on the formula sheet (τ, ζ/ω₀ links, Z_L = jωL, Z_C = 1/(jωC), C/L combinations, AC max power). Sleep early"],
-   ["rv-2sh4-c","2sh4","2SH4 NEW material 4 (~1.5 h): L30 abstract class and interface, UML diagrams, Pop-Up Lecture 1 recursion. Then sleep early"],
-   ["nw-2di4-m10","2di4","2DI4 (~1.5 h): Module 10 is still empty on Avenue, so do the Fall 2026 2DI4 MIDTERM (Avenue > Exams) timed, check with the solution rubric. Redo misses"]]},
+   ["pe-2ci4-1","2ci4","2CI4 past final from Avenue, timed at 2.5 hours, then every mistake"],
+   ["pe-2ci4-0","2ci4","2CI4 (30 min, no timed redo): reread your marked midterm and the Practice Final Q1-3 weak-spots PDF"],
+   ["rv-2ci4-all","2ci4","2CI4 one-page summary of what's NOT on the formula sheet (τ, ζ/ω₀ links, Z_L = jωL, Z_C = 1/(jωC), C/L combinations, AC max power). Sleep early"]]},
   {date:"2026-12-12", label:"Sat Dec 12", tasks:[
    ["x2ci4","2ci4","2CI4 FINAL, 12:30 PM"],
    ["x2mt3","music","MUSIC 2MT3 FINAL, 4:00–5:00 PM, online quiz on Avenue (Quizzes → Final Exam). 60 questions in 60 minutes, one attempt. Grab food after 2CI4 and be logged in by 3:55"],
-   ["ev-2sh4-12","2sh4","Evening, light (~1 h), REVIEW of old C: pointer arithmetic, address-data duality (& and *), const placement (L11–L13)"]]},
+   ["rv-2sh4-b","2sh4","Evening (~1.5 h): 2SH4 NEW material 2: L23–L25, function and operator overloads, Stack and Array List ADTs"]]},
   {date:"2026-12-13", label:"Sun Dec 13", tasks:[
-   ["rv-2sh4-d","2sh4","2SH4 REVIEW of old C/C++ (~1.5 h): dynamic memory, malloc/free vs new/delete, 2D and jagged arrays on the heap (L14–L16)"],
-   ["pe-2sh4-1","2sh4","2SH4 past final 2024 (Avenue, Exam Preparation), timed 2 h on paper: Q1 MC, Q2 code analysis, Q3 debugging. Skip the old long-coding Q4. Check with the solution"],
-   ["rv-2sh4-e","2sh4","Evening: redo the 2024 final mistakes, then 2 short 1-page coding questions by hand (a class with Rule of 4, a derived class with a virtual function)"],
-   ["rv-2di4-m34","2di4","2DI4 REVIEW Modules 3–4 (~2 h): combinational logic, Verilog, ROM/PLA. Practice book + starred problems"]]},
+   ["rv-2sh4-x2","2sh4","2SH4 NEW material 3 (~1.5 h): L27–L29, inheritance, composition, polymorphism (static vs dynamic binding, virtual)"],
+   ["rv-2sh4-c","2sh4","2SH4 NEW material 4 (~1.5 h): L30 abstract class and interface, UML diagrams, Pop-Up Lecture 1 recursion"],
+   ["pe-2sh4-1","2sh4","2SH4 past final 2024 (Avenue, Exam Preparation), timed 2 h on paper: Q1 MC, Q2 code analysis, Q3 debugging. Skip the old long-coding Q4. Check with the solution"]]},
   {date:"2026-12-14", label:"Mon Dec 14", tasks:[
+   ["rv-2sh4-d","2sh4","Morning (~1 h): 2SH4 old C quick review (10% of the exam): pointer arithmetic, & and *, const placement, malloc/free vs new/delete, 2D arrays on the heap (L11–L16)"],
    ["pe-2sh4-2","2sh4","Morning: 2SH4 past final 2025 (or the next 2024+ one on Avenue), timed, by hand, check with the solution"],
    ["mk-2sh4-1","2sh4","Afternoon: redo every mistake from both finals, then write the 4 special member functions from memory once more and say when each is called. Eat, rest, go"],
    ["x2sh4","2sh4","2SH4 FINAL, 7:30 PM"]]},
   {date:"2026-12-15", label:"Tue Dec 15", tasks:[
-   ["pe-2di4-1","2di4","2DI4 past Test 1s (2009, 2010, 2013), timed, by hand, then check"],
-   ["rv-2di4-m1","2di4","2DI4 REVIEW Modules 1–2 quick pass (number systems, Boolean algebra, K-maps), most important problems only"],
-   ["pe-2di4-2","2di4","2DI4 past Test 2s (2008, 2009, 2010: sequential circuits), timed, by hand, then check"]]},
+   ["nw-2di4-m7","2di4","2DI4 NEW Module 7 (~1.5 h): digital data and error detection, parity generator/checker, sequence detector (slides + Tutorial 9), then Module 7 Problems 1–4"],
+   ["nw-2di4-m8","2di4","2DI4 NEW Module 8 (~2 h): memory, RAM, memory decoding, ROM (slides + Tutorial 10), then the Module 8 recommended problems (starred first, solutions on Avenue)"],
+   ["rv-2di4-m34","2di4","2DI4 REVIEW Modules 3–4 (~2 h): combinational logic, Verilog, ROM/PLA. Practice book + starred problems"],
+   ["rv-2di4-m1","2di4","2DI4 REVIEW Modules 1–2 quick pass (number systems, Boolean algebra, K-maps), most important problems only"]]},
   {date:"2026-12-16", label:"Wed Dec 16", tasks:[
+   ["nw-2di4-m9","2di4","2DI4 NEW Module 9 (~1.5 h): register transfer level (RTL) design, slides + Tutorial 11, then textbook 8.11, 8.30 and a few of 8.31(a–o)"],
+   ["nw-2di4-m10","2di4","2DI4 Fall 2026 MIDTERM (Avenue > Exams), timed, check with the solution rubric. Redo misses"],
    ["pe-2di4-3","2di4","2DI4 MOCK FINAL, timed 2.5 h, closed notes: two starred problems from every module (practice book for 1–6, recommended problems for 7–9), mixed order, by hand. Then mark it and add every miss to the redo list"],
-   ["rv-2di4-all","2di4","2DI4 redo every practice-book and past-test problem you got wrong"],
    ["rv-2di4-fin","2di4","2DI4 one page of methods per module, plus Labs 1–5. Sleep early"]]},
   {date:"2026-12-17", label:"Thu Dec 17", tasks:[
    ["x2di4","2di4","2DI4 FINAL, 12:30 PM"],
