@@ -157,7 +157,7 @@ details.past{margin-top:28px;border-top:1px solid var(--line,#3334);padding-top:
 <div class="wrap">
   <header>
     <h1>Fall 2026 Study Board</h1>
-    <p class="sub">Reset Fri Dec 11: every block is a whole MODULE or a PRACTICE FINAL, new material first, then straight into practice finals. Fri: 2CI4 only, two Avenue past finals. Sat: 2CI4 final, 2MT3 quiz, then 2SH4 Module 1. Sun–Mon: 2SH4 Modules 2–7 + 2–3 practice finals, final Mon 7:30 PM. Tue: 2DI4 Modules 7, 8, 9, 10. Wed: 2 practice finals for 2DI4, final Thu. STATS Modules 1–5 Tue–Sat + sample final. MATH Sat eve–Mon. Anything you skip turns red and stays at the top until you tick it.</p>
+    <p class="sub">Reset Fri Dec 11: every block is a whole MODULE or a PRACTICE FINAL, new material first, then straight into practice finals. Fri: 2CI4 only, two Avenue past finals. Sat: 2CI4 final, 2MT3 quiz, then 2SH4 Module 1. Sun–Mon: 2SH4 Modules 2–7 + 2–3 practice finals, final Mon 7:30 PM. Tue: 2DI4 Modules 7, 8, 9, 10. Wed: 2 practice finals for 2DI4, final Thu. STATS: 10 booklet modules Tue eve, Thu eve, Fri, Sat morning + both sample finals. MATH Sat eve–Mon. Anything you skip turns red and stays at the top until you tick it.</p>
     <div class="links">
       <a href="https://avenue.cllmcmaster.ca/d2l/home" target="_blank" rel="noopener">Avenue to Learn</a>
       <a href="https://claude.ai/artifact/4ouvwWyM1dZXHYdhSbyjY6" target="_blank" rel="noopener">Full catch-up plan</a>
@@ -384,7 +384,7 @@ const PHASES = [
    ["nw-2di4-m8", "2di4", "2DI4 MODULE 8 COMPLETE (~2 h): memory, RAM, memory decoding, ROM, all Module 8 problems"],
    ["nw-2di4-m9", "2di4", "2DI4 MODULE 9 COMPLETE (~2 h): RTL design, textbook 8.11, 8.30, 8.31(a–o)"],
    ["nw-2di4-mod10", "2di4", "2DI4 MODULE 10 COMPLETE (~1 h): the whole module from the booklet (short by nature, not cut)"],
-   ["rv-stats-k1", "stats", "Evening, if energy: STATS MODULE 1, L1–L10 (~2 h): Ch. 2–4.4, probability and distributions. Its sample-final twins + Midterm 1 misses"]]},
+   ["st-m1", "stats", "Evening, if energy: STATS MODULE 1 COMPLETE (~2.5 h): counting and conditional probability. Booklet notes, both sample-final twins, then the fresh twin questions"]]},
   {date:"2026-12-16", label:"Wed Dec 16", tasks:[
    ["pe-2di4-3", "2di4", "2DI4 PRACTICE FINAL 1 (the booklet's final-exam section), timed 2.5 h, closed notes, by hand. Mark it and redo every miss"],
    ["pe-2di4-4", "2di4", "2DI4 PRACTICE FINAL 2 (booklet's second set / old Test 1s and 2s mix), timed. Mark it"],
@@ -392,13 +392,19 @@ const PHASES = [
    ["rv-2di4-fin", "2di4", "2DI4 one page of methods per module + mistake list. Sleep early"]]},
   {date:"2026-12-17", label:"Thu Dec 17", tasks:[
    ["x2di4", "2di4", "2DI4 FINAL, 12:30 PM"],
-   ["rv-stats-k2", "stats", "Evening: STATS MODULE 2, L11–L19 (~2 h): normal and exponential, joint distributions, descriptive stats, sampling and CLT. Sample-final twins + Midterm 2 misses"]]},
+   ["st-m2", "stats", "Evening: STATS MODULE 2 COMPLETE (~2 h): discrete distributions. Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["st-m3", "stats", "STATS MODULE 3 COMPLETE (~2 h): continuous, normal, exponential. Booklet notes, both sample-final twins, then the fresh twin questions"]]},
   {date:"2026-12-18", label:"Fri Dec 18", tasks:[
-   ["rv-stats-k3", "stats", "STATS MODULE 3, L20–L25 (~2 h): Ch. 8 confidence intervals (z, t, χ², proportions). Sample-final twins"],
-   ["rv-stats-k4", "stats", "STATS MODULE 4, L26–L34 (~2.5 h): Ch. 9 hypothesis tests. Sample-final twins"],
-   ["pe-stats-1", "stats", "STATS PRACTICE FINAL: the sample final, timed 2.5 h, then every mistake"]]},
+   ["st-m4", "stats", "STATS MODULE 4 COMPLETE (~2 h): joint distributions and covariance. Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["st-m5", "stats", "STATS MODULE 5 COMPLETE (~1.5 h): estimation, CLT, MSE. Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["st-m6", "stats", "STATS MODULE 6 COMPLETE (~1.5 h): confidence intervals. Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["st-m7", "stats", "STATS MODULE 7 COMPLETE (~3 h): one-sample hypothesis tests (biggest, 4 of 28 Qs). Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["pe-stats-1", "stats", "STATS SAMPLE FINAL 1 (Avenue), timed 150 min, 28 MC. Mark with the booklet's answer key, redo every miss"]]},
   {date:"2026-12-19", label:"Sat Dec 19", tasks:[
-   ["rv-stats-k5", "stats", "Morning, light: STATS MODULE 5, L35–L38 review sessions, then one page of every distribution, interval and test + your mistake list"],
+   ["st-m8", "stats", "Morning: STATS MODULE 8 COMPLETE (~1.5 h): two-sample tests. Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["st-m9", "stats", "STATS MODULE 9 COMPLETE (~1.5 h): regression. Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["st-m10", "stats", "STATS MODULE 10 COMPLETE (~1.5 h): ANOVA and LSD. Booklet notes, both sample-final twins, then the fresh twin questions"],
+   ["pe-stats-2", "stats", "STATS SAMPLE FINAL 2, timed. Short on time? Do Q15–28 only (~75 min). Then the mistake list"],
    ["xstats", "stats", "STATS FINAL, 4:00 PM"],
    ["p8m", "math", "Evening: MATH 4.4 and later (new since Test 2): one YouTube video per section, then Practice 8 4.4.54, 4.4.57, 4.4.69"],
    ["rv-math-c3b", "math", "Evening: MATH (~1.5 h) 3.6–4.3, redo the Test 2 problems you lost marks on"]]},
@@ -616,6 +622,18 @@ const sHw=secs=>secs.map(x=>["hw-stats-"+x,"Section "+x+" exercises: "+SH[x]]);
 const sGroups=secs=>secs.map(x=>{const ps=expandProbs(SH[x]);return [(x==="HT"?"Hypothesis testing":"Section "+x)+" ("+ps.length+(ps.length>1?" problems)":" problem)"),ps.map(q=>["hw-stats-p"+q,(q.startsWith("Ex")?q:"Exercise "+q)+(PT[q]?": "+PT[q]:"")])]});
 const lecs=(c,a,b)=>{const o=[];for(let i=a;i<=b;i++)o.push(["lec-"+c+"-"+i,"Lecture "+i]);return o};
 const DETAILS={
+ "st-m1":{"title": "STATS 3Y03 Module 1: counting and conditional probability (~2.5 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m1-n", "Module notes (slide cites)"], ["stq-m1-sf", "Both sample-final twins, worked"], ["stq-m1-tw", "Fresh twin questions, then check"]]]]},
+ "st-m2":{"title": "STATS 3Y03 Module 2: discrete distributions (~2 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m2-n", "Module notes (slide cites)"], ["stq-m2-sf", "Both sample-final twins, worked"], ["stq-m2-tw", "Fresh twin questions, then check"]]]]},
+ "st-m3":{"title": "STATS 3Y03 Module 3: continuous, normal, exponential (~2 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m3-n", "Module notes (slide cites)"], ["stq-m3-sf", "Both sample-final twins, worked"], ["stq-m3-tw", "Fresh twin questions, then check"]]]]},
+ "st-m4":{"title": "STATS 3Y03 Module 4: joint distributions and covariance (~2 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m4-n", "Module notes (slide cites)"], ["stq-m4-sf", "Both sample-final twins, worked"], ["stq-m4-tw", "Fresh twin questions, then check"]]]]},
+ "st-m5":{"title": "STATS 3Y03 Module 5: estimation, CLT, MSE (~1.5 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m5-n", "Module notes (slide cites)"], ["stq-m5-sf", "Both sample-final twins, worked"], ["stq-m5-tw", "Fresh twin questions, then check"]]]]},
+ "st-m6":{"title": "STATS 3Y03 Module 6: confidence intervals (~1.5 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m6-n", "Module notes (slide cites)"], ["stq-m6-sf", "Both sample-final twins, worked"], ["stq-m6-tw", "Fresh twin questions, then check"]]]]},
+ "st-m7":{"title": "STATS 3Y03 Module 7: one-sample hypothesis tests (biggest, 4 of 28 Qs) (~3 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m7-n", "Module notes (slide cites)"], ["stq-m7-sf", "Both sample-final twins, worked"], ["stq-m7-tw", "Fresh twin questions, then check"]]]]},
+ "st-m8":{"title": "STATS 3Y03 Module 8: two-sample tests (~1.5 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m8-n", "Module notes (slide cites)"], ["stq-m8-sf", "Both sample-final twins, worked"], ["stq-m8-tw", "Fresh twin questions, then check"]]]]},
+ "st-m9":{"title": "STATS 3Y03 Module 9: regression (~1.5 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m9-n", "Module notes (slide cites)"], ["stq-m9-sf", "Both sample-final twins, worked"], ["stq-m9-tw", "Fresh twin questions, then check"]]]]},
+ "st-m10":{"title": "STATS 3Y03 Module 10: ANOVA and LSD (~1.5 h)", "about": "Booklet: project files stats3y03/STATS 3Y03 Final Exam Review Booklet.pdf. Final: 28 MC, 150 min, L1–38; each real question is a twin of a sample-final one.", "groups": [["Do", [["stq-m10-n", "Module notes (slide cites)"], ["stq-m10-sf", "Both sample-final twins, worked"], ["stq-m10-tw", "Fresh twin questions, then check"]]]]},
+ "pe-stats-1":{"title": "STATS 3Y03: Sample Final 1, timed (~2.5 h)", "about": "Avenue sample final 1. Answer key at the back of the booklet.", "groups": [["Do", [["stq-sf1-do", "Write it timed, 150 min"], ["stq-sf1-mk", "Mark and redo every miss"]]]]},
+ "pe-stats-2":{"title": "STATS 3Y03: Sample Final 2, timed (~2.5 h)", "about": "Avenue sample final 2. Answer key at the back of the booklet.", "groups": [["Do", [["stq-sf2-do", "Write it timed (or Q15–28 only)"], ["stq-sf2-mk", "Mark it, one-page mistake list"]]]]},
  "pe-2ci4-p2":{"title": "ELECENG 2CI4: Practice final 2 (Avenue past final), timed", "about": "Avenue 2CI4 > Exams > Past Final Exams (2016–2024, with solutions). Use the next newest one after Practice final 1.", "groups": [["Do", [["peq-2ci4-p2-do", "Write it timed, 2.5 h, formula sheet only"], ["peq-2ci4-p2-mk", "Mark it with the solution"], ["peq-2ci4-p2-re", "Redo every miss without looking"]]]]},
  "rv-2ci4-am":{"title": "ELECENG 2CI4: exam-morning warm-up (~1 h)", "about": "Light. No new problems.", "groups": [["Do", [["rvq-2ci4-am-ml", "Mistake list from both practice finals"], ["rvq-2ci4-am-fs", "Formula sheet read-through"], ["rvq-2ci4-am-calc", "fx-991MS: one complex multiply/divide and one 2x2 solve"]]]]},
  "md-2sh4-1":{"title": "COMPENG 2SH4 Module 1: C++ basics and classes, L19–L22 (~2 h)", "about": "Do this module on the 2SH4 Final Prep site (https://claude.ai/artifact/PtdJjHeV6XLtHMvf7kg5QL): short lecture from Scott's slides, then final-style questions only (Q1 MC, Q2 code analysis, Q3 debugging, Q4 short coding). Final is 90% C++, 10% C.", "groups": [["Do", [["mdq-2sh4-1-l", "Read the module's short lecture"], ["mdq-2sh4-1-0", "References and pass by value / reference / pointer"], ["mdq-2sh4-1-1", "Classes, const getters, new/delete"], ["mdq-2sh4-1-2", "Min 4 special member functions, when each is called, deep vs shallow copy"], ["mdq-2sh4-1-q", "All the module's final-style questions, then check"]]]]},
